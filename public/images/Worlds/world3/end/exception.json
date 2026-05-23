@@ -1,0 +1,22 @@
+{
+  "metadata": {
+    "imageWidth": 500,
+    "imageHeight": 410.91160220994476,
+    "targetDensity": 20,
+    "totalValidNodes": 0
+  },
+  "controlPoints": [],
+  "exclusionZones": [
+    {
+      "x": 250,
+      "y": 401,
+      "r": 27
+    },
+    {
+      "x": 255,
+      "y": 370,
+      "r": 31
+    }
+  ],
+  "levelNodes": []
+}

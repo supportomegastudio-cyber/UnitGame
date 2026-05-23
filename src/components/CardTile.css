@@ -1,0 +1,172 @@
+.card-tile {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 4px;
+  background: transparent;
+  animation: card-idle 3s ease-in-out infinite;
+  animation-delay: calc(var(--i, 0) * 0.05s);
+}
+
+.card-tile:active {
+  transform: scale(0.94);
+}
+
+.card-tile.flash .card-tile__frame {
+  animation: upgrade-flash 0.6s ease-out;
+}
+
+.card-tile.locked {
+  opacity: 0.55;
+  filter: grayscale(0.4);
+}
+
+.card-tile__frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 3/4;
+  border-radius: var(--radius-md);
+  padding: 3px;
+  background: var(--rarity-border);
+  box-shadow: 0 0 12px var(--rarity-glow), var(--shadow-card);
+  overflow: hidden;
+}
+
+.card-tile__shine {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(105deg, transparent 40%, rgba(255,255,255,0.25) 50%, transparent 60%);
+  animation: shine-sweep 4s ease-in-out infinite;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.card-tile__portrait {
+  width: 100%;
+  height: 100%;
+  border-radius: calc(var(--radius-md) - 3px);
+  background: linear-gradient(160deg, var(--bg-elevated) 0%, #1e2d4a 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.card-tile__portrait::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 30% 20%, var(--rarity-glow), transparent 60%);
+  animation: rarity-pulse 2.5s ease-in-out infinite;
+}
+
+.card-tile__glyph {
+  font-size: 28px;
+  font-weight: 800;
+  color: var(--rarity-color);
+  text-shadow: 0 0 20px var(--rarity-glow);
+  z-index: 1;
+}
+
+.card-tile.compact .card-tile__glyph {
+  font-size: 20px;
+}
+
+.card-tile__cost {
+  position: absolute;
+  top: 6px;
+  left: 6px;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  font-weight: 700;
+  color: #7ec8ff;
+  z-index: 3;
+}
+
+.card-tile__level {
+  position: absolute;
+  bottom: 6px;
+  right: 6px;
+  font-size: 10px;
+  font-weight: 700;
+  background: rgba(0,0,0,0.65);
+  padding: 2px 6px;
+  border-radius: 6px;
+  z-index: 3;
+}
+
+.card-tile__role {
+  position: absolute;
+  bottom: 6px;
+  left: 4px;
+  font-size: 8px;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+  max-width: 60%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  z-index: 3;
+}
+
+.card-tile__lock {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  z-index: 4;
+  background: rgba(0,0,0,0.35);
+}
+
+.card-tile__name {
+  font-size: 11px;
+  font-weight: 600;
+  text-align: center;
+  line-height: 1.2;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: var(--text-secondary);
+}
+
+.badge {
+  position: absolute;
+  font-size: 9px;
+  font-weight: 800;
+  padding: 2px 5px;
+  border-radius: 4px;
+  z-index: 5;
+}
+
+.badge--new {
+  top: 0;
+  right: 0;
+  background: var(--danger);
+  color: #fff;
+}
+
+.badge--up {
+  top: 0;
+  left: 0;
+  background: var(--success);
+  color: #042;
+}
+
+.badge--fav {
+  top: 18px;
+  right: 0;
+  color: var(--warn);
+  font-size: 12px;
+  padding: 0;
+}

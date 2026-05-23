@@ -1,0 +1,368 @@
+{
+  "generatedAt": "2026-05-16T14:57:39.444417+00:00",
+  "source": "public/images/units_split/manifest.json",
+  "verifiedCount": 55,
+  "needsManualCleanupCount": 5,
+  "units": [
+    {
+      "unit": "building_bomb_tower_out",
+      "batch": 1,
+      "status": "verified",
+      "notes": ""
+    },
+    {
+      "unit": "building_elixir_collector_out",
+      "batch": 1,
+      "status": "verified",
+      "notes": ""
+    },
+    {
+      "unit": "building_firespirit_hut_out",
+      "batch": 1,
+      "status": "verified",
+      "notes": ""
+    },
+    {
+      "unit": "building_goblin_hut_out",
+      "batch": 1,
+      "status": "verified",
+      "notes": ""
+    },
+    {
+      "unit": "building_inferno_tower_out",
+      "batch": 1,
+      "status": "verified",
+      "notes": ""
+    },
+    {
+      "unit": "building_mega_bomb_out",
+      "batch": 1,
+      "status": "verified",
+      "notes": ""
+    },
+    {
+      "unit": "building_mortar_out",
+      "batch": 1,
+      "status": "verified",
+      "notes": ""
+    },
+    {
+      "unit": "building_rage_bottle_out",
+      "batch": 1,
+      "status": "verified",
+      "notes": ""
+    },
+    {
+      "unit": "building_tesla_out",
+      "batch": 1,
+      "status": "verified",
+      "notes": ""
+    },
+    {
+      "unit": "building_tombstone_out",
+      "batch": 1,
+      "status": "verified",
+      "notes": ""
+    },
+    {
+      "unit": "building_xbow_out",
+      "batch": 2,
+      "status": "verified",
+      "notes": ""
+    },
+    {
+      "unit": "chr_archer_out",
+      "batch": 2,
+      "status": "verified",
+      "notes": ""
+    },
+    {
+      "unit": "chr_axe_man_out",
+      "batch": 2,
+      "status": "verified",
+      "notes": ""
+    },
+    {
+      "unit": "chr_baby_dragon_out",
+      "batch": 2,
+      "status": "verified",
+      "notes": ""
+    },
+    {
+      "unit": "chr_balloon_out",
+      "batch": 2,
+      "status": "needs_manual_cleanup",
+      "notes": "Mixed utility parts in representative dirs; needs manual move/attack clip boundaries."
+    },
+    {
+      "unit": "chr_bandit_out",
+      "batch": 2,
+      "status": "needs_manual_cleanup",
+      "notes": "One direction still picks dash/fx-dominant frame; needs manual per-dir representative selection."
+    },
+    {
+      "unit": "chr_barbarian_out",
+      "batch": 2,
+      "status": "verified",
+      "notes": ""
+    },
+    {
+      "unit": "chr_bats_out",
+      "batch": 2,
+      "status": "verified",
+      "notes": ""
+    },
+    {
+      "unit": "chr_battle_ram_out",
+      "batch": 2,
+      "status": "needs_manual_cleanup",
+      "notes": "Back-half directions include partial rider/effect content; needs manual clip segmentation."
+    },
+    {
+      "unit": "chr_black_knight_out",
+      "batch": 2,
+      "status": "verified",
+      "notes": ""
+    },
+    {
+      "unit": "chr_bomber_out",
+      "batch": 3,
+      "status": "verified",
+      "notes": ""
+    },
+    {
+      "unit": "chr_bowler_out",
+      "batch": 3,
+      "status": "verified",
+      "notes": ""
+    },
+    {
+      "unit": "chr_dark_witch_out",
+      "batch": 3,
+      "status": "verified",
+      "notes": ""
+    },
+    {
+      "unit": "chr_electro_wizard_out",
+      "batch": 3,
+      "status": "verified",
+      "notes": ""
+    },
+    {
+      "unit": "chr_fire_firespirit_out",
+      "batch": 3,
+      "status": "verified",
+      "notes": ""
+    },
+    {
+      "unit": "chr_flying_machine_out",
+      "batch": 3,
+      "status": "verified",
+      "notes": ""
+    },
+    {
+      "unit": "chr_giant_out",
+      "batch": 3,
+      "status": "verified",
+      "notes": ""
+    },
+    {
+      "unit": "chr_giant_skeleton_out",
+      "batch": 3,
+      "status": "verified",
+      "notes": ""
+    },
+    {
+      "unit": "chr_goblin_archer_out",
+      "batch": 3,
+      "status": "verified",
+      "notes": ""
+    },
+    {
+      "unit": "chr_goblin_blowdart_out",
+      "batch": 3,
+      "status": "verified",
+      "notes": ""
+    },
+    {
+      "unit": "chr_goblin_out",
+      "batch": 4,
+      "status": "verified",
+      "notes": ""
+    },
+    {
+      "unit": "chr_goblin_referee_out",
+      "batch": 4,
+      "status": "needs_manual_cleanup",
+      "notes": "Last directions include tiny prop-only frames; needs manual range/phase cleanup."
+    },
+    {
+      "unit": "chr_golem_out",
+      "batch": 4,
+      "status": "verified",
+      "notes": ""
+    },
+    {
+      "unit": "chr_golemite_out",
+      "batch": 4,
+      "status": "verified",
+      "notes": ""
+    },
+    {
+      "unit": "chr_hog_rider_out",
+      "batch": 4,
+      "status": "verified",
+      "notes": ""
+    },
+    {
+      "unit": "chr_ice_spirits_out",
+      "batch": 4,
+      "status": "verified",
+      "notes": ""
+    },
+    {
+      "unit": "chr_ice_wizard_out",
+      "batch": 4,
+      "status": "verified",
+      "notes": ""
+    },
+    {
+      "unit": "chr_knight_out",
+      "batch": 4,
+      "status": "verified",
+      "notes": ""
+    },
+    {
+      "unit": "chr_lava_hound_out",
+      "batch": 4,
+      "status": "verified",
+      "notes": ""
+    },
+    {
+      "unit": "chr_lava_pups_out",
+      "batch": 4,
+      "status": "verified",
+      "notes": ""
+    },
+    {
+      "unit": "chr_mega_knight_out",
+      "batch": 5,
+      "status": "verified",
+      "notes": ""
+    },
+    {
+      "unit": "chr_mega_minion_out",
+      "batch": 5,
+      "status": "verified",
+      "notes": ""
+    },
+    {
+      "unit": "chr_miner_out",
+      "batch": 5,
+      "status": "verified",
+      "notes": ""
+    },
+    {
+      "unit": "chr_mini_pekka_out",
+      "batch": 5,
+      "status": "verified",
+      "notes": ""
+    },
+    {
+      "unit": "chr_minion_out",
+      "batch": 5,
+      "status": "verified",
+      "notes": ""
+    },
+    {
+      "unit": "chr_movingcannon_out",
+      "batch": 5,
+      "status": "verified",
+      "notes": ""
+    },
+    {
+      "unit": "chr_musketeer_out",
+      "batch": 5,
+      "status": "verified",
+      "notes": ""
+    },
+    {
+      "unit": "chr_pekka_out",
+      "batch": 5,
+      "status": "verified",
+      "notes": ""
+    },
+    {
+      "unit": "chr_prince_out",
+      "batch": 5,
+      "status": "verified",
+      "notes": ""
+    },
+    {
+      "unit": "chr_princess_out",
+      "batch": 5,
+      "status": "verified",
+      "notes": ""
+    },
+    {
+      "unit": "chr_rage_barbarian_out",
+      "batch": 6,
+      "status": "verified",
+      "notes": ""
+    },
+    {
+      "unit": "chr_royal_giant_out",
+      "batch": 6,
+      "status": "verified",
+      "notes": ""
+    },
+    {
+      "unit": "chr_skeleton_balloon_out",
+      "batch": 6,
+      "status": "needs_manual_cleanup",
+      "notes": "Single-direction pack only; expected as special object but not full directional troop set."
+    },
+    {
+      "unit": "chr_skeleton_out",
+      "batch": 6,
+      "status": "verified",
+      "notes": ""
+    },
+    {
+      "unit": "chr_skeleton_warrior_out",
+      "batch": 6,
+      "status": "verified",
+      "notes": ""
+    },
+    {
+      "unit": "chr_snowman_out",
+      "batch": 6,
+      "status": "verified",
+      "notes": ""
+    },
+    {
+      "unit": "chr_valkyrie_out",
+      "batch": 6,
+      "status": "verified",
+      "notes": ""
+    },
+    {
+      "unit": "chr_witch_out",
+      "batch": 6,
+      "status": "verified",
+      "notes": ""
+    },
+    {
+      "unit": "chr_wizard_out",
+      "batch": 6,
+      "status": "verified",
+      "notes": ""
+    },
+    {
+      "unit": "chr_zap_machine_out",
+      "batch": 6,
+      "status": "verified",
+      "notes": ""
+    }
+  ]
+}

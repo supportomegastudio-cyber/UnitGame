@@ -1,0 +1,325 @@
+{
+  "arena_id": "arena4",
+  "arena_name": "arena4",
+  "world_id": 1,
+  "chapter_id": 1,
+  "arena_type": "dual_lane",
+  "arena_image": "arena4.png",
+  "dimensions": {
+    "width": 1086,
+    "height": 1448
+  },
+  "gameplay": {
+    "lane_count": 2,
+    "bridge_count": 2,
+    "supports_split_paths": false,
+    "supports_air_units": true
+  },
+  "towers": [
+    {
+      "id": "tower_l9s2sn7r1",
+      "team": "enemy",
+      "type": "core_tower",
+      "x": 531,
+      "y": 161,
+      "radius": 100,
+      "hp": 4000
+    },
+    {
+      "id": "tower_o1l8w9kvf",
+      "team": "player",
+      "type": "core_tower",
+      "x": 541,
+      "y": 1169,
+      "radius": 100,
+      "hp": 4000
+    },
+    {
+      "id": "tower_7psxiyvm9",
+      "team": "enemy",
+      "type": "side_tower",
+      "x": 276,
+      "y": 338,
+      "radius": 45,
+      "hp": 4000
+    },
+    {
+      "id": "tower_mp09b55y2",
+      "team": "enemy",
+      "type": "side_tower",
+      "x": 808,
+      "y": 348,
+      "radius": 45,
+      "hp": 4000
+    },
+    {
+      "id": "tower_uimq9hl7y",
+      "team": "player",
+      "type": "side_tower",
+      "x": 229,
+      "y": 882,
+      "radius": 45,
+      "hp": 4000
+    },
+    {
+      "id": "tower_uu8v77e6v",
+      "team": "player",
+      "type": "side_tower",
+      "x": 838,
+      "y": 885,
+      "radius": 45,
+      "hp": 4000
+    }
+  ],
+  "navigation_paths": [
+    {
+      "id": "path_87ej69fpp",
+      "team": "ground_units",
+      "nodes": [
+        {
+          "x": 398,
+          "y": 1165
+        },
+        {
+          "x": 311,
+          "y": 1145
+        },
+        {
+          "x": 311,
+          "y": 1023
+        },
+        {
+          "x": 310,
+          "y": 1005
+        },
+        {
+          "x": 383,
+          "y": 904
+        },
+        {
+          "x": 375,
+          "y": 834
+        },
+        {
+          "x": 348,
+          "y": 744
+        },
+        {
+          "x": 348,
+          "y": 588
+        },
+        {
+          "x": 357,
+          "y": 474
+        },
+        {
+          "x": 380,
+          "y": 416
+        },
+        {
+          "x": 409,
+          "y": 355
+        },
+        {
+          "x": 392,
+          "y": 312
+        },
+        {
+          "x": 363,
+          "y": 274
+        },
+        {
+          "x": 363,
+          "y": 227
+        },
+        {
+          "x": 392,
+          "y": 204
+        },
+        {
+          "x": 392,
+          "y": 312
+        },
+        {
+          "x": 679,
+          "y": 312
+        },
+        {
+          "x": 717,
+          "y": 280
+        },
+        {
+          "x": 726,
+          "y": 245
+        },
+        {
+          "x": 717,
+          "y": 193
+        },
+        {
+          "x": 685,
+          "y": 193
+        },
+        {
+          "x": 720,
+          "y": 239
+        },
+        {
+          "x": 694,
+          "y": 326
+        },
+        {
+          "x": 697,
+          "y": 402
+        },
+        {
+          "x": 720,
+          "y": 439
+        },
+        {
+          "x": 723,
+          "y": 506
+        },
+        {
+          "x": 726,
+          "y": 588
+        },
+        {
+          "x": 738,
+          "y": 765
+        },
+        {
+          "x": 694,
+          "y": 826
+        },
+        {
+          "x": 694,
+          "y": 939
+        },
+        {
+          "x": 738,
+          "y": 985
+        },
+        {
+          "x": 749,
+          "y": 1023
+        },
+        {
+          "x": 749,
+          "y": 1099
+        },
+        {
+          "x": 740,
+          "y": 1157
+        },
+        {
+          "x": 682,
+          "y": 1177
+        },
+        {
+          "x": 740,
+          "y": 1107
+        },
+        {
+          "x": 740,
+          "y": 1046
+        },
+        {
+          "x": 682,
+          "y": 794
+        },
+        {
+          "x": 348,
+          "y": 814
+        },
+        {
+          "x": 305,
+          "y": 1090
+        },
+        {
+          "x": 380,
+          "y": 1165
+        },
+        {
+          "x": 404,
+          "y": 1165
+        }
+      ]
+    }
+  ],
+  "collision_obstacles": [
+    {
+      "id": "obstacle_orfddqt10",
+      "shape": "circle",
+      "x": 262,
+      "y": 508,
+      "radius": 45
+    },
+    {
+      "id": "obstacle_s5a79v2jf",
+      "shape": "circle",
+      "x": 419,
+      "y": 490,
+      "radius": 45
+    },
+    {
+      "id": "obstacle_oc2yyovkp",
+      "shape": "circle",
+      "x": 648,
+      "y": 499,
+      "radius": 45
+    },
+    {
+      "id": "obstacle_ysyyudhna",
+      "shape": "circle",
+      "x": 871,
+      "y": 484,
+      "radius": 80
+    },
+    {
+      "id": "obstacle_lpxwy6hgv",
+      "shape": "circle",
+      "x": 425,
+      "y": 989,
+      "radius": 45
+    },
+    {
+      "id": "obstacle_e8ekju6of",
+      "shape": "circle",
+      "x": 654,
+      "y": 995,
+      "radius": 45
+    },
+    {
+      "id": "obstacle_y61pq768j",
+      "shape": "circle",
+      "x": 923,
+      "y": 1057,
+      "radius": 80
+    }
+  ],
+  "deployment_zones": [
+    {
+      "id": "zone_ks6br8xhr",
+      "team": "player",
+      "shape": "rectangle",
+      "x": 241,
+      "y": 731,
+      "width": 600,
+      "height": 450
+    },
+    {
+      "id": "zone_fm7uzajs7",
+      "team": "enemy",
+      "shape": "rectangle",
+      "x": 238,
+      "y": 107,
+      "width": 600,
+      "height": 450
+    }
+  ],
+  "hazards": [],
+  "tags": [
+    "draft"
+  ]
+}

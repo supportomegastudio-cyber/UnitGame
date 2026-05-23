@@ -1,0 +1,31 @@
+{
+  "defaultDeck": [
+    "card_001",
+    "card_002",
+    "card_003",
+    "card_004",
+    "card_005",
+    "card_006",
+    "card_007",
+    "card_008"
+  ],
+  "recommended": [
+    {
+      "id": "starter_balanced",
+      "nameKey": "deck.starter_balanced",
+      "name": "Balanced Starter",
+      "cardIds": [
+        "card_001",
+        "card_002",
+        "card_003",
+        "card_004",
+        "card_005",
+        "card_006",
+        "card_007",
+        "card_008"
+      ],
+      "isRecommended": true
+    }
+  ],
+  "deckSize": 8
+}

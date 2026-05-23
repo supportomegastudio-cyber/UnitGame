@@ -1,0 +1,14 @@
+---
+pid: 15768
+cwd: "C:\\Users\\yaswa"
+command: "cd \"C:\\Users\\yaswa\\.cursor\\projects\\C-Users-yaswa-AppData-Local-Temp-58ea6602-7daa-4c7d-8862-b0f90030ea41\"; Get-ChildItem -Recurse -Depth 2 -ErrorAction SilentlyContinue | Select-Object FullName -First 50"
+started_at: 2026-05-15T06:17:16.415Z
+running_for_ms: 41705    
+---
+
+
+---
+exit_code: 0
+elapsed_ms: 46618
+ended_at: 2026-05-15T06:18:03.033Z
+---

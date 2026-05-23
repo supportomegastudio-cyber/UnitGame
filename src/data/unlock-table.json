@@ -1,0 +1,1002 @@
+[
+  {
+    "cardId": "card_001",
+    "source": "starter",
+    "playerLevel": 1,
+    "worldId": "greenhaven_forest",
+    "arenaId": "training_grounds",
+    "rewardTextKey": "unlock.card_001.reward"
+  },
+  {
+    "cardId": "card_002",
+    "source": "starter",
+    "playerLevel": 1,
+    "worldId": "greenhaven_forest",
+    "arenaId": "training_grounds",
+    "rewardTextKey": "unlock.card_002.reward"
+  },
+  {
+    "cardId": "card_003",
+    "source": "starter",
+    "playerLevel": 1,
+    "worldId": "greenhaven_forest",
+    "arenaId": "training_grounds",
+    "rewardTextKey": "unlock.card_003.reward"
+  },
+  {
+    "cardId": "card_004",
+    "source": "starter",
+    "playerLevel": 1,
+    "worldId": "greenhaven_forest",
+    "arenaId": "training_grounds",
+    "rewardTextKey": "unlock.card_004.reward"
+  },
+  {
+    "cardId": "card_005",
+    "source": "starter",
+    "playerLevel": 1,
+    "worldId": "greenhaven_forest",
+    "arenaId": "training_grounds",
+    "rewardTextKey": "unlock.card_005.reward"
+  },
+  {
+    "cardId": "card_006",
+    "source": "starter",
+    "playerLevel": 1,
+    "worldId": "greenhaven_forest",
+    "arenaId": "training_grounds",
+    "rewardTextKey": "unlock.card_006.reward"
+  },
+  {
+    "cardId": "card_007",
+    "source": "starter",
+    "playerLevel": 1,
+    "worldId": "greenhaven_forest",
+    "arenaId": "training_grounds",
+    "rewardTextKey": "unlock.card_007.reward"
+  },
+  {
+    "cardId": "card_008",
+    "source": "starter",
+    "playerLevel": 1,
+    "worldId": "greenhaven_forest",
+    "arenaId": "training_grounds",
+    "rewardTextKey": "unlock.card_008.reward"
+  },
+  {
+    "cardId": "card_009",
+    "source": "player_level",
+    "playerLevel": 2,
+    "worldId": "greenhaven_forest",
+    "arenaId": "training_grounds",
+    "rewardTextKey": "unlock.card_009.reward"
+  },
+  {
+    "cardId": "card_010",
+    "source": "player_level",
+    "playerLevel": 3,
+    "worldId": "greenhaven_forest",
+    "arenaId": "training_grounds",
+    "rewardTextKey": "unlock.card_010.reward"
+  },
+  {
+    "cardId": "card_011",
+    "source": "player_level",
+    "playerLevel": 4,
+    "worldId": "greenhaven_forest",
+    "arenaId": "training_grounds",
+    "rewardTextKey": "unlock.card_011.reward"
+  },
+  {
+    "cardId": "card_012",
+    "source": "player_level",
+    "playerLevel": 5,
+    "worldId": "greenhaven_forest",
+    "arenaId": "training_grounds",
+    "rewardTextKey": "unlock.card_012.reward"
+  },
+  {
+    "cardId": "card_013",
+    "source": "player_level",
+    "playerLevel": 5,
+    "worldId": "greenhaven_forest",
+    "arenaId": "training_grounds",
+    "rewardTextKey": "unlock.card_013.reward"
+  },
+  {
+    "cardId": "card_014",
+    "source": "player_level",
+    "playerLevel": 6,
+    "worldId": "greenhaven_forest",
+    "arenaId": "training_grounds",
+    "rewardTextKey": "unlock.card_014.reward"
+  },
+  {
+    "cardId": "card_015",
+    "source": "player_level",
+    "playerLevel": 6,
+    "worldId": "greenhaven_forest",
+    "arenaId": "training_grounds",
+    "rewardTextKey": "unlock.card_015.reward"
+  },
+  {
+    "cardId": "card_016",
+    "source": "player_level",
+    "playerLevel": 7,
+    "worldId": "greenhaven_forest",
+    "arenaId": "training_grounds",
+    "rewardTextKey": "unlock.card_016.reward"
+  },
+  {
+    "cardId": "card_017",
+    "source": "player_level",
+    "playerLevel": 7,
+    "worldId": "greenhaven_forest",
+    "arenaId": "training_grounds",
+    "rewardTextKey": "unlock.card_017.reward"
+  },
+  {
+    "cardId": "card_018",
+    "source": "player_level",
+    "playerLevel": 8,
+    "worldId": "greenhaven_forest",
+    "arenaId": "training_grounds",
+    "rewardTextKey": "unlock.card_018.reward"
+  },
+  {
+    "cardId": "card_019",
+    "source": "player_level",
+    "playerLevel": 8,
+    "worldId": "greenhaven_forest",
+    "arenaId": "training_grounds",
+    "rewardTextKey": "unlock.card_019.reward"
+  },
+  {
+    "cardId": "card_020",
+    "source": "player_level",
+    "playerLevel": 9,
+    "worldId": "greenhaven_forest",
+    "arenaId": "training_grounds",
+    "rewardTextKey": "unlock.card_020.reward"
+  },
+  {
+    "cardId": "card_021",
+    "source": "player_level",
+    "playerLevel": 90,
+    "worldId": "ember_volcano",
+    "arenaId": "bronze_gate",
+    "rewardTextKey": "unlock.card_021.reward"
+  },
+  {
+    "cardId": "card_022",
+    "source": "player_level",
+    "playerLevel": 90,
+    "worldId": "ember_volcano",
+    "arenaId": "bronze_gate",
+    "rewardTextKey": "unlock.card_022.reward"
+  },
+  {
+    "cardId": "card_023",
+    "source": "player_level",
+    "playerLevel": 91,
+    "worldId": "ember_volcano",
+    "arenaId": "bronze_gate",
+    "rewardTextKey": "unlock.card_023.reward"
+  },
+  {
+    "cardId": "card_024",
+    "source": "player_level",
+    "playerLevel": 91,
+    "worldId": "ember_volcano",
+    "arenaId": "bronze_gate",
+    "rewardTextKey": "unlock.card_024.reward"
+  },
+  {
+    "cardId": "card_025",
+    "source": "player_level",
+    "playerLevel": 92,
+    "worldId": "ember_volcano",
+    "arenaId": "bronze_gate",
+    "rewardTextKey": "unlock.card_025.reward"
+  },
+  {
+    "cardId": "card_026",
+    "source": "player_level",
+    "playerLevel": 92,
+    "worldId": "ember_volcano",
+    "arenaId": "bronze_gate",
+    "rewardTextKey": "unlock.card_026.reward"
+  },
+  {
+    "cardId": "card_027",
+    "source": "player_level",
+    "playerLevel": 93,
+    "worldId": "ember_volcano",
+    "arenaId": "bronze_gate",
+    "rewardTextKey": "unlock.card_027.reward"
+  },
+  {
+    "cardId": "card_028",
+    "source": "player_level",
+    "playerLevel": 93,
+    "worldId": "ember_volcano",
+    "arenaId": "bronze_gate",
+    "rewardTextKey": "unlock.card_028.reward"
+  },
+  {
+    "cardId": "card_029",
+    "source": "player_level",
+    "playerLevel": 94,
+    "worldId": "ember_volcano",
+    "arenaId": "bronze_gate",
+    "rewardTextKey": "unlock.card_029.reward"
+  },
+  {
+    "cardId": "card_030",
+    "source": "player_level",
+    "playerLevel": 95,
+    "worldId": "ember_volcano",
+    "arenaId": "bronze_gate",
+    "rewardTextKey": "unlock.card_030.reward"
+  },
+  {
+    "cardId": "card_031",
+    "source": "player_level",
+    "playerLevel": 95,
+    "worldId": "ember_volcano",
+    "arenaId": "bronze_gate",
+    "rewardTextKey": "unlock.card_031.reward"
+  },
+  {
+    "cardId": "card_032",
+    "source": "player_level",
+    "playerLevel": 96,
+    "worldId": "ember_volcano",
+    "arenaId": "bronze_gate",
+    "rewardTextKey": "unlock.card_032.reward"
+  },
+  {
+    "cardId": "card_033",
+    "source": "player_level",
+    "playerLevel": 176,
+    "worldId": "frostfang_kingdom",
+    "arenaId": "silver_spire",
+    "rewardTextKey": "unlock.card_033.reward"
+  },
+  {
+    "cardId": "card_034",
+    "source": "player_level",
+    "playerLevel": 177,
+    "worldId": "frostfang_kingdom",
+    "arenaId": "silver_spire",
+    "rewardTextKey": "unlock.card_034.reward"
+  },
+  {
+    "cardId": "card_035",
+    "source": "player_level",
+    "playerLevel": 177,
+    "worldId": "frostfang_kingdom",
+    "arenaId": "silver_spire",
+    "rewardTextKey": "unlock.card_035.reward"
+  },
+  {
+    "cardId": "card_036",
+    "source": "player_level",
+    "playerLevel": 178,
+    "worldId": "frostfang_kingdom",
+    "arenaId": "silver_spire",
+    "rewardTextKey": "unlock.card_036.reward"
+  },
+  {
+    "cardId": "card_037",
+    "source": "player_level",
+    "playerLevel": 178,
+    "worldId": "frostfang_kingdom",
+    "arenaId": "silver_spire",
+    "rewardTextKey": "unlock.card_037.reward"
+  },
+  {
+    "cardId": "card_038",
+    "source": "player_level",
+    "playerLevel": 179,
+    "worldId": "frostfang_kingdom",
+    "arenaId": "silver_spire",
+    "rewardTextKey": "unlock.card_038.reward"
+  },
+  {
+    "cardId": "card_039",
+    "source": "player_level",
+    "playerLevel": 179,
+    "worldId": "frostfang_kingdom",
+    "arenaId": "silver_spire",
+    "rewardTextKey": "unlock.card_039.reward"
+  },
+  {
+    "cardId": "card_040",
+    "source": "player_level",
+    "playerLevel": 180,
+    "worldId": "frostfang_kingdom",
+    "arenaId": "silver_spire",
+    "rewardTextKey": "unlock.card_040.reward"
+  },
+  {
+    "cardId": "card_041",
+    "source": "player_level",
+    "playerLevel": 180,
+    "worldId": "frostfang_kingdom",
+    "arenaId": "silver_spire",
+    "rewardTextKey": "unlock.card_041.reward"
+  },
+  {
+    "cardId": "card_042",
+    "source": "player_level",
+    "playerLevel": 181,
+    "worldId": "frostfang_kingdom",
+    "arenaId": "silver_spire",
+    "rewardTextKey": "unlock.card_042.reward"
+  },
+  {
+    "cardId": "card_043",
+    "source": "player_level",
+    "playerLevel": 181,
+    "worldId": "frostfang_kingdom",
+    "arenaId": "silver_spire",
+    "rewardTextKey": "unlock.card_043.reward"
+  },
+  {
+    "cardId": "card_044",
+    "source": "player_level",
+    "playerLevel": 182,
+    "worldId": "frostfang_kingdom",
+    "arenaId": "silver_spire",
+    "rewardTextKey": "unlock.card_044.reward"
+  },
+  {
+    "cardId": "card_045",
+    "source": "player_level",
+    "playerLevel": 262,
+    "worldId": "sandspire_desert",
+    "arenaId": "gold_nexus",
+    "rewardTextKey": "unlock.card_045.reward"
+  },
+  {
+    "cardId": "card_046",
+    "source": "player_level",
+    "playerLevel": 263,
+    "worldId": "sandspire_desert",
+    "arenaId": "gold_nexus",
+    "rewardTextKey": "unlock.card_046.reward"
+  },
+  {
+    "cardId": "card_047",
+    "source": "player_level",
+    "playerLevel": 263,
+    "worldId": "sandspire_desert",
+    "arenaId": "gold_nexus",
+    "rewardTextKey": "unlock.card_047.reward"
+  },
+  {
+    "cardId": "card_048",
+    "source": "player_level",
+    "playerLevel": 264,
+    "worldId": "sandspire_desert",
+    "arenaId": "gold_nexus",
+    "rewardTextKey": "unlock.card_048.reward"
+  },
+  {
+    "cardId": "card_049",
+    "source": "player_level",
+    "playerLevel": 264,
+    "worldId": "sandspire_desert",
+    "arenaId": "gold_nexus",
+    "rewardTextKey": "unlock.card_049.reward"
+  },
+  {
+    "cardId": "card_050",
+    "source": "player_level",
+    "playerLevel": 265,
+    "worldId": "sandspire_desert",
+    "arenaId": "gold_nexus",
+    "rewardTextKey": "unlock.card_050.reward"
+  },
+  {
+    "cardId": "card_051",
+    "source": "player_level",
+    "playerLevel": 265,
+    "worldId": "sandspire_desert",
+    "arenaId": "gold_nexus",
+    "rewardTextKey": "unlock.card_051.reward"
+  },
+  {
+    "cardId": "card_052",
+    "source": "player_level",
+    "playerLevel": 266,
+    "worldId": "sandspire_desert",
+    "arenaId": "gold_nexus",
+    "rewardTextKey": "unlock.card_052.reward"
+  },
+  {
+    "cardId": "card_053",
+    "source": "player_level",
+    "playerLevel": 266,
+    "worldId": "sandspire_desert",
+    "arenaId": "gold_nexus",
+    "rewardTextKey": "unlock.card_053.reward"
+  },
+  {
+    "cardId": "card_054",
+    "source": "player_level",
+    "playerLevel": 267,
+    "worldId": "sandspire_desert",
+    "arenaId": "gold_nexus",
+    "rewardTextKey": "unlock.card_054.reward"
+  },
+  {
+    "cardId": "card_055",
+    "source": "player_level",
+    "playerLevel": 267,
+    "worldId": "sandspire_desert",
+    "arenaId": "gold_nexus",
+    "rewardTextKey": "unlock.card_055.reward"
+  },
+  {
+    "cardId": "card_056",
+    "source": "player_level",
+    "playerLevel": 268,
+    "worldId": "sandspire_desert",
+    "arenaId": "gold_nexus",
+    "rewardTextKey": "unlock.card_056.reward"
+  },
+  {
+    "cardId": "card_057",
+    "source": "player_level",
+    "playerLevel": 348,
+    "worldId": "stormpeak_mountains",
+    "arenaId": "mythic_throne",
+    "rewardTextKey": "unlock.card_057.reward"
+  },
+  {
+    "cardId": "card_058",
+    "source": "player_level",
+    "playerLevel": 349,
+    "worldId": "stormpeak_mountains",
+    "arenaId": "mythic_throne",
+    "rewardTextKey": "unlock.card_058.reward"
+  },
+  {
+    "cardId": "card_059",
+    "source": "player_level",
+    "playerLevel": 349,
+    "worldId": "stormpeak_mountains",
+    "arenaId": "mythic_throne",
+    "rewardTextKey": "unlock.card_059.reward"
+  },
+  {
+    "cardId": "card_060",
+    "source": "player_level",
+    "playerLevel": 350,
+    "worldId": "stormpeak_mountains",
+    "arenaId": "mythic_throne",
+    "rewardTextKey": "unlock.card_060.reward"
+  },
+  {
+    "cardId": "card_061",
+    "source": "player_level",
+    "playerLevel": 350,
+    "worldId": "stormpeak_mountains",
+    "arenaId": "mythic_throne",
+    "rewardTextKey": "unlock.card_061.reward"
+  },
+  {
+    "cardId": "card_062",
+    "source": "player_level",
+    "playerLevel": 351,
+    "worldId": "stormpeak_mountains",
+    "arenaId": "mythic_throne",
+    "rewardTextKey": "unlock.card_062.reward"
+  },
+  {
+    "cardId": "card_063",
+    "source": "player_level",
+    "playerLevel": 351,
+    "worldId": "stormpeak_mountains",
+    "arenaId": "mythic_throne",
+    "rewardTextKey": "unlock.card_063.reward"
+  },
+  {
+    "cardId": "card_064",
+    "source": "player_level",
+    "playerLevel": 352,
+    "worldId": "stormpeak_mountains",
+    "arenaId": "mythic_throne",
+    "rewardTextKey": "unlock.card_064.reward"
+  },
+  {
+    "cardId": "card_065",
+    "source": "player_level",
+    "playerLevel": 352,
+    "worldId": "stormpeak_mountains",
+    "arenaId": "mythic_throne",
+    "rewardTextKey": "unlock.card_065.reward"
+  },
+  {
+    "cardId": "card_066",
+    "source": "player_level",
+    "playerLevel": 353,
+    "worldId": "stormpeak_mountains",
+    "arenaId": "mythic_throne",
+    "rewardTextKey": "unlock.card_066.reward"
+  },
+  {
+    "cardId": "card_067",
+    "source": "player_level",
+    "playerLevel": 353,
+    "worldId": "stormpeak_mountains",
+    "arenaId": "mythic_throne",
+    "rewardTextKey": "unlock.card_067.reward"
+  },
+  {
+    "cardId": "card_068",
+    "source": "player_level",
+    "playerLevel": 354,
+    "worldId": "stormpeak_mountains",
+    "arenaId": "mythic_throne",
+    "rewardTextKey": "unlock.card_068.reward"
+  },
+  {
+    "cardId": "card_069",
+    "source": "player_level",
+    "playerLevel": 434,
+    "worldId": "shadow_realm",
+    "arenaId": "training_grounds",
+    "rewardTextKey": "unlock.card_069.reward"
+  },
+  {
+    "cardId": "card_070",
+    "source": "player_level",
+    "playerLevel": 435,
+    "worldId": "shadow_realm",
+    "arenaId": "training_grounds",
+    "rewardTextKey": "unlock.card_070.reward"
+  },
+  {
+    "cardId": "card_071",
+    "source": "player_level",
+    "playerLevel": 435,
+    "worldId": "shadow_realm",
+    "arenaId": "training_grounds",
+    "rewardTextKey": "unlock.card_071.reward"
+  },
+  {
+    "cardId": "card_072",
+    "source": "player_level",
+    "playerLevel": 436,
+    "worldId": "shadow_realm",
+    "arenaId": "training_grounds",
+    "rewardTextKey": "unlock.card_072.reward"
+  },
+  {
+    "cardId": "card_073",
+    "source": "player_level",
+    "playerLevel": 436,
+    "worldId": "shadow_realm",
+    "arenaId": "training_grounds",
+    "rewardTextKey": "unlock.card_073.reward"
+  },
+  {
+    "cardId": "card_074",
+    "source": "player_level",
+    "playerLevel": 437,
+    "worldId": "shadow_realm",
+    "arenaId": "training_grounds",
+    "rewardTextKey": "unlock.card_074.reward"
+  },
+  {
+    "cardId": "card_075",
+    "source": "player_level",
+    "playerLevel": 437,
+    "worldId": "shadow_realm",
+    "arenaId": "training_grounds",
+    "rewardTextKey": "unlock.card_075.reward"
+  },
+  {
+    "cardId": "card_076",
+    "source": "player_level",
+    "playerLevel": 438,
+    "worldId": "shadow_realm",
+    "arenaId": "training_grounds",
+    "rewardTextKey": "unlock.card_076.reward"
+  },
+  {
+    "cardId": "card_077",
+    "source": "player_level",
+    "playerLevel": 438,
+    "worldId": "shadow_realm",
+    "arenaId": "training_grounds",
+    "rewardTextKey": "unlock.card_077.reward"
+  },
+  {
+    "cardId": "card_078",
+    "source": "player_level",
+    "playerLevel": 439,
+    "worldId": "shadow_realm",
+    "arenaId": "training_grounds",
+    "rewardTextKey": "unlock.card_078.reward"
+  },
+  {
+    "cardId": "card_079",
+    "source": "player_level",
+    "playerLevel": 439,
+    "worldId": "shadow_realm",
+    "arenaId": "training_grounds",
+    "rewardTextKey": "unlock.card_079.reward"
+  },
+  {
+    "cardId": "card_080",
+    "source": "player_level",
+    "playerLevel": 440,
+    "worldId": "shadow_realm",
+    "arenaId": "training_grounds",
+    "rewardTextKey": "unlock.card_080.reward"
+  },
+  {
+    "cardId": "card_081",
+    "source": "player_level",
+    "playerLevel": 520,
+    "worldId": "crystal_sanctum",
+    "arenaId": "bronze_gate",
+    "rewardTextKey": "unlock.card_081.reward"
+  },
+  {
+    "cardId": "card_082",
+    "source": "player_level",
+    "playerLevel": 521,
+    "worldId": "crystal_sanctum",
+    "arenaId": "bronze_gate",
+    "rewardTextKey": "unlock.card_082.reward"
+  },
+  {
+    "cardId": "card_083",
+    "source": "player_level",
+    "playerLevel": 521,
+    "worldId": "crystal_sanctum",
+    "arenaId": "bronze_gate",
+    "rewardTextKey": "unlock.card_083.reward"
+  },
+  {
+    "cardId": "card_084",
+    "source": "player_level",
+    "playerLevel": 522,
+    "worldId": "crystal_sanctum",
+    "arenaId": "bronze_gate",
+    "rewardTextKey": "unlock.card_084.reward"
+  },
+  {
+    "cardId": "card_085",
+    "source": "player_level",
+    "playerLevel": 522,
+    "worldId": "crystal_sanctum",
+    "arenaId": "bronze_gate",
+    "rewardTextKey": "unlock.card_085.reward"
+  },
+  {
+    "cardId": "card_086",
+    "source": "player_level",
+    "playerLevel": 523,
+    "worldId": "crystal_sanctum",
+    "arenaId": "bronze_gate",
+    "rewardTextKey": "unlock.card_086.reward"
+  },
+  {
+    "cardId": "card_087",
+    "source": "player_level",
+    "playerLevel": 523,
+    "worldId": "crystal_sanctum",
+    "arenaId": "bronze_gate",
+    "rewardTextKey": "unlock.card_087.reward"
+  },
+  {
+    "cardId": "card_088",
+    "source": "player_level",
+    "playerLevel": 524,
+    "worldId": "crystal_sanctum",
+    "arenaId": "bronze_gate",
+    "rewardTextKey": "unlock.card_088.reward"
+  },
+  {
+    "cardId": "card_089",
+    "source": "player_level",
+    "playerLevel": 524,
+    "worldId": "crystal_sanctum",
+    "arenaId": "bronze_gate",
+    "rewardTextKey": "unlock.card_089.reward"
+  },
+  {
+    "cardId": "card_090",
+    "source": "player_level",
+    "playerLevel": 525,
+    "worldId": "crystal_sanctum",
+    "arenaId": "bronze_gate",
+    "rewardTextKey": "unlock.card_090.reward"
+  },
+  {
+    "cardId": "card_091",
+    "source": "player_level",
+    "playerLevel": 525,
+    "worldId": "crystal_sanctum",
+    "arenaId": "bronze_gate",
+    "rewardTextKey": "unlock.card_091.reward"
+  },
+  {
+    "cardId": "card_092",
+    "source": "player_level",
+    "playerLevel": 526,
+    "worldId": "crystal_sanctum",
+    "arenaId": "bronze_gate",
+    "rewardTextKey": "unlock.card_092.reward"
+  },
+  {
+    "cardId": "card_093",
+    "source": "player_level",
+    "playerLevel": 606,
+    "worldId": "sky_citadel",
+    "arenaId": "silver_spire",
+    "rewardTextKey": "unlock.card_093.reward"
+  },
+  {
+    "cardId": "card_094",
+    "source": "player_level",
+    "playerLevel": 607,
+    "worldId": "sky_citadel",
+    "arenaId": "silver_spire",
+    "rewardTextKey": "unlock.card_094.reward"
+  },
+  {
+    "cardId": "card_095",
+    "source": "player_level",
+    "playerLevel": 607,
+    "worldId": "sky_citadel",
+    "arenaId": "silver_spire",
+    "rewardTextKey": "unlock.card_095.reward"
+  },
+  {
+    "cardId": "card_096",
+    "source": "player_level",
+    "playerLevel": 608,
+    "worldId": "sky_citadel",
+    "arenaId": "silver_spire",
+    "rewardTextKey": "unlock.card_096.reward"
+  },
+  {
+    "cardId": "card_097",
+    "source": "player_level",
+    "playerLevel": 608,
+    "worldId": "sky_citadel",
+    "arenaId": "silver_spire",
+    "rewardTextKey": "unlock.card_097.reward"
+  },
+  {
+    "cardId": "card_098",
+    "source": "player_level",
+    "playerLevel": 609,
+    "worldId": "sky_citadel",
+    "arenaId": "silver_spire",
+    "rewardTextKey": "unlock.card_098.reward"
+  },
+  {
+    "cardId": "card_099",
+    "source": "player_level",
+    "playerLevel": 609,
+    "worldId": "sky_citadel",
+    "arenaId": "silver_spire",
+    "rewardTextKey": "unlock.card_099.reward"
+  },
+  {
+    "cardId": "card_100",
+    "source": "player_level",
+    "playerLevel": 610,
+    "worldId": "sky_citadel",
+    "arenaId": "silver_spire",
+    "rewardTextKey": "unlock.card_100.reward"
+  },
+  {
+    "cardId": "card_101",
+    "source": "player_level",
+    "playerLevel": 610,
+    "worldId": "sky_citadel",
+    "arenaId": "silver_spire",
+    "rewardTextKey": "unlock.card_101.reward"
+  },
+  {
+    "cardId": "card_102",
+    "source": "player_level",
+    "playerLevel": 611,
+    "worldId": "sky_citadel",
+    "arenaId": "silver_spire",
+    "rewardTextKey": "unlock.card_102.reward"
+  },
+  {
+    "cardId": "card_103",
+    "source": "player_level",
+    "playerLevel": 611,
+    "worldId": "sky_citadel",
+    "arenaId": "silver_spire",
+    "rewardTextKey": "unlock.card_103.reward"
+  },
+  {
+    "cardId": "card_104",
+    "source": "player_level",
+    "playerLevel": 612,
+    "worldId": "sky_citadel",
+    "arenaId": "silver_spire",
+    "rewardTextKey": "unlock.card_104.reward"
+  },
+  {
+    "cardId": "card_105",
+    "source": "player_level",
+    "playerLevel": 692,
+    "worldId": "mech_dominion",
+    "arenaId": "gold_nexus",
+    "rewardTextKey": "unlock.card_105.reward"
+  },
+  {
+    "cardId": "card_106",
+    "source": "player_level",
+    "playerLevel": 693,
+    "worldId": "mech_dominion",
+    "arenaId": "gold_nexus",
+    "rewardTextKey": "unlock.card_106.reward"
+  },
+  {
+    "cardId": "card_107",
+    "source": "player_level",
+    "playerLevel": 693,
+    "worldId": "mech_dominion",
+    "arenaId": "gold_nexus",
+    "rewardTextKey": "unlock.card_107.reward"
+  },
+  {
+    "cardId": "card_108",
+    "source": "player_level",
+    "playerLevel": 694,
+    "worldId": "mech_dominion",
+    "arenaId": "gold_nexus",
+    "rewardTextKey": "unlock.card_108.reward"
+  },
+  {
+    "cardId": "card_109",
+    "source": "player_level",
+    "playerLevel": 694,
+    "worldId": "mech_dominion",
+    "arenaId": "gold_nexus",
+    "rewardTextKey": "unlock.card_109.reward"
+  },
+  {
+    "cardId": "card_110",
+    "source": "player_level",
+    "playerLevel": 695,
+    "worldId": "mech_dominion",
+    "arenaId": "gold_nexus",
+    "rewardTextKey": "unlock.card_110.reward"
+  },
+  {
+    "cardId": "card_111",
+    "source": "player_level",
+    "playerLevel": 695,
+    "worldId": "mech_dominion",
+    "arenaId": "gold_nexus",
+    "rewardTextKey": "unlock.card_111.reward"
+  },
+  {
+    "cardId": "card_112",
+    "source": "player_level",
+    "playerLevel": 696,
+    "worldId": "mech_dominion",
+    "arenaId": "gold_nexus",
+    "rewardTextKey": "unlock.card_112.reward"
+  },
+  {
+    "cardId": "card_113",
+    "source": "player_level",
+    "playerLevel": 696,
+    "worldId": "mech_dominion",
+    "arenaId": "gold_nexus",
+    "rewardTextKey": "unlock.card_113.reward"
+  },
+  {
+    "cardId": "card_114",
+    "source": "player_level",
+    "playerLevel": 697,
+    "worldId": "mech_dominion",
+    "arenaId": "gold_nexus",
+    "rewardTextKey": "unlock.card_114.reward"
+  },
+  {
+    "cardId": "card_115",
+    "source": "player_level",
+    "playerLevel": 697,
+    "worldId": "mech_dominion",
+    "arenaId": "gold_nexus",
+    "rewardTextKey": "unlock.card_115.reward"
+  },
+  {
+    "cardId": "card_116",
+    "source": "player_level",
+    "playerLevel": 698,
+    "worldId": "mech_dominion",
+    "arenaId": "gold_nexus",
+    "rewardTextKey": "unlock.card_116.reward"
+  },
+  {
+    "cardId": "card_117",
+    "source": "player_level",
+    "playerLevel": 778,
+    "worldId": "void_dimension",
+    "arenaId": "mythic_throne",
+    "rewardTextKey": "unlock.card_117.reward"
+  },
+  {
+    "cardId": "card_118",
+    "source": "player_level",
+    "playerLevel": 779,
+    "worldId": "void_dimension",
+    "arenaId": "mythic_throne",
+    "rewardTextKey": "unlock.card_118.reward"
+  },
+  {
+    "cardId": "card_119",
+    "source": "player_level",
+    "playerLevel": 779,
+    "worldId": "void_dimension",
+    "arenaId": "mythic_throne",
+    "rewardTextKey": "unlock.card_119.reward"
+  },
+  {
+    "cardId": "card_120",
+    "source": "player_level",
+    "playerLevel": 780,
+    "worldId": "void_dimension",
+    "arenaId": "mythic_throne",
+    "rewardTextKey": "unlock.card_120.reward"
+  },
+  {
+    "cardId": "card_121",
+    "source": "player_level",
+    "playerLevel": 780,
+    "worldId": "void_dimension",
+    "arenaId": "mythic_throne",
+    "rewardTextKey": "unlock.card_121.reward"
+  },
+  {
+    "cardId": "card_122",
+    "source": "player_level",
+    "playerLevel": 781,
+    "worldId": "void_dimension",
+    "arenaId": "mythic_throne",
+    "rewardTextKey": "unlock.card_122.reward"
+  },
+  {
+    "cardId": "card_123",
+    "source": "player_level",
+    "playerLevel": 781,
+    "worldId": "void_dimension",
+    "arenaId": "mythic_throne",
+    "rewardTextKey": "unlock.card_123.reward"
+  },
+  {
+    "cardId": "card_124",
+    "source": "player_level",
+    "playerLevel": 782,
+    "worldId": "void_dimension",
+    "arenaId": "mythic_throne",
+    "rewardTextKey": "unlock.card_124.reward"
+  },
+  {
+    "cardId": "card_125",
+    "source": "player_level",
+    "playerLevel": 783,
+    "worldId": "void_dimension",
+    "arenaId": "mythic_throne",
+    "rewardTextKey": "unlock.card_125.reward"
+  }
+]

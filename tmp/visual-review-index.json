@@ -1,0 +1,724 @@
+{
+  "generatedAt": "2026-05-16T14:11:25.129564Z",
+  "totalUnits": 60,
+  "batches": {
+    "size": 10,
+    "count": 6
+  },
+  "rows": [
+    {
+      "unit": "building_bomb_tower_out",
+      "batch": 1,
+      "status": "needs_manual_plan",
+      "flags": [
+        "auto_plan"
+      ],
+      "moveSheet": "tmp/direction_sheets/building_bomb_tower_out__move.png",
+      "attackSheet": "tmp/direction_sheets/building_bomb_tower_out__attack.png",
+      "visualReviewed": false,
+      "visualNotes": ""
+    },
+    {
+      "unit": "building_elixir_collector_out",
+      "batch": 1,
+      "status": "needs_manual_plan",
+      "flags": [
+        "auto_plan"
+      ],
+      "moveSheet": "tmp/direction_sheets/building_elixir_collector_out__move.png",
+      "attackSheet": "tmp/direction_sheets/building_elixir_collector_out__attack.png",
+      "visualReviewed": false,
+      "visualNotes": ""
+    },
+    {
+      "unit": "building_firespirit_hut_out",
+      "batch": 1,
+      "status": "needs_manual_plan",
+      "flags": [
+        "auto_plan"
+      ],
+      "moveSheet": "tmp/direction_sheets/building_firespirit_hut_out__move.png",
+      "attackSheet": "tmp/direction_sheets/building_firespirit_hut_out__attack.png",
+      "visualReviewed": false,
+      "visualNotes": ""
+    },
+    {
+      "unit": "building_goblin_hut_out",
+      "batch": 1,
+      "status": "needs_manual_plan",
+      "flags": [
+        "auto_plan"
+      ],
+      "moveSheet": "tmp/direction_sheets/building_goblin_hut_out__move.png",
+      "attackSheet": "tmp/direction_sheets/building_goblin_hut_out__attack.png",
+      "visualReviewed": false,
+      "visualNotes": ""
+    },
+    {
+      "unit": "building_inferno_tower_out",
+      "batch": 1,
+      "status": "needs_manual_plan",
+      "flags": [
+        "auto_plan"
+      ],
+      "moveSheet": "tmp/direction_sheets/building_inferno_tower_out__move.png",
+      "attackSheet": "tmp/direction_sheets/building_inferno_tower_out__attack.png",
+      "visualReviewed": false,
+      "visualNotes": ""
+    },
+    {
+      "unit": "building_mega_bomb_out",
+      "batch": 1,
+      "status": "needs_manual_plan",
+      "flags": [
+        "auto_plan"
+      ],
+      "moveSheet": "tmp/direction_sheets/building_mega_bomb_out__move.png",
+      "attackSheet": "tmp/direction_sheets/building_mega_bomb_out__attack.png",
+      "visualReviewed": false,
+      "visualNotes": ""
+    },
+    {
+      "unit": "building_mortar_out",
+      "batch": 1,
+      "status": "needs_manual_plan",
+      "flags": [
+        "auto_plan"
+      ],
+      "moveSheet": "tmp/direction_sheets/building_mortar_out__move.png",
+      "attackSheet": "tmp/direction_sheets/building_mortar_out__attack.png",
+      "visualReviewed": false,
+      "visualNotes": ""
+    },
+    {
+      "unit": "building_rage_bottle_out",
+      "batch": 1,
+      "status": "needs_manual_plan",
+      "flags": [
+        "auto_plan"
+      ],
+      "moveSheet": "tmp/direction_sheets/building_rage_bottle_out__move.png",
+      "attackSheet": "tmp/direction_sheets/building_rage_bottle_out__attack.png",
+      "visualReviewed": false,
+      "visualNotes": ""
+    },
+    {
+      "unit": "building_tesla_out",
+      "batch": 1,
+      "status": "needs_manual_plan",
+      "flags": [
+        "auto_plan"
+      ],
+      "moveSheet": "tmp/direction_sheets/building_tesla_out__move.png",
+      "attackSheet": "tmp/direction_sheets/building_tesla_out__attack.png",
+      "visualReviewed": false,
+      "visualNotes": ""
+    },
+    {
+      "unit": "building_tombstone_out",
+      "batch": 1,
+      "status": "needs_manual_plan",
+      "flags": [
+        "auto_plan"
+      ],
+      "moveSheet": "tmp/direction_sheets/building_tombstone_out__move.png",
+      "attackSheet": "tmp/direction_sheets/building_tombstone_out__attack.png",
+      "visualReviewed": false,
+      "visualNotes": ""
+    },
+    {
+      "unit": "building_xbow_out",
+      "batch": 2,
+      "status": "needs_manual_plan",
+      "flags": [
+        "auto_plan"
+      ],
+      "moveSheet": "tmp/direction_sheets/building_xbow_out__move.png",
+      "attackSheet": "tmp/direction_sheets/building_xbow_out__attack.png",
+      "visualReviewed": false,
+      "visualNotes": ""
+    },
+    {
+      "unit": "chr_archer_out",
+      "batch": 2,
+      "status": "verified",
+      "flags": [],
+      "moveSheet": "tmp/direction_sheets/chr_archer_out__move.png",
+      "attackSheet": "tmp/direction_sheets/chr_archer_out__attack.png",
+      "visualReviewed": false,
+      "visualNotes": ""
+    },
+    {
+      "unit": "chr_axe_man_out",
+      "batch": 2,
+      "status": "needs_direction_layout_check",
+      "flags": [
+        "move_interleaved_likely",
+        "attack_interleaved_likely",
+        "auto_plan"
+      ],
+      "moveSheet": "tmp/direction_sheets/chr_axe_man_out__move.png",
+      "attackSheet": "tmp/direction_sheets/chr_axe_man_out__attack.png",
+      "visualReviewed": false,
+      "visualNotes": ""
+    },
+    {
+      "unit": "chr_baby_dragon_out",
+      "batch": 2,
+      "status": "needs_manual_plan",
+      "flags": [
+        "auto_plan"
+      ],
+      "moveSheet": "tmp/direction_sheets/chr_baby_dragon_out__move.png",
+      "attackSheet": "tmp/direction_sheets/chr_baby_dragon_out__attack.png",
+      "visualReviewed": false,
+      "visualNotes": ""
+    },
+    {
+      "unit": "chr_balloon_out",
+      "batch": 2,
+      "status": "needs_layer_check",
+      "flags": [
+        "move_low_coverage_parts",
+        "attack_low_coverage_parts",
+        "auto_plan"
+      ],
+      "moveSheet": "tmp/direction_sheets/chr_balloon_out__move.png",
+      "attackSheet": "tmp/direction_sheets/chr_balloon_out__attack.png",
+      "visualReviewed": false,
+      "visualNotes": ""
+    },
+    {
+      "unit": "chr_bandit_out",
+      "batch": 2,
+      "status": "needs_manual_plan",
+      "flags": [
+        "auto_plan"
+      ],
+      "moveSheet": "tmp/direction_sheets/chr_bandit_out__move.png",
+      "attackSheet": "tmp/direction_sheets/chr_bandit_out__attack.png",
+      "visualReviewed": false,
+      "visualNotes": ""
+    },
+    {
+      "unit": "chr_barbarian_out",
+      "batch": 2,
+      "status": "needs_manual_plan",
+      "flags": [
+        "auto_plan"
+      ],
+      "moveSheet": "tmp/direction_sheets/chr_barbarian_out__move.png",
+      "attackSheet": "tmp/direction_sheets/chr_barbarian_out__attack.png",
+      "visualReviewed": false,
+      "visualNotes": ""
+    },
+    {
+      "unit": "chr_bats_out",
+      "batch": 2,
+      "status": "needs_manual_plan",
+      "flags": [
+        "auto_plan"
+      ],
+      "moveSheet": "tmp/direction_sheets/chr_bats_out__move.png",
+      "attackSheet": "tmp/direction_sheets/chr_bats_out__attack.png",
+      "visualReviewed": false,
+      "visualNotes": ""
+    },
+    {
+      "unit": "chr_battle_ram_out",
+      "batch": 2,
+      "status": "needs_manual_plan",
+      "flags": [
+        "auto_plan"
+      ],
+      "moveSheet": "tmp/direction_sheets/chr_battle_ram_out__move.png",
+      "attackSheet": "tmp/direction_sheets/chr_battle_ram_out__attack.png",
+      "visualReviewed": false,
+      "visualNotes": ""
+    },
+    {
+      "unit": "chr_black_knight_out",
+      "batch": 2,
+      "status": "needs_manual_plan",
+      "flags": [
+        "auto_plan"
+      ],
+      "moveSheet": "tmp/direction_sheets/chr_black_knight_out__move.png",
+      "attackSheet": "tmp/direction_sheets/chr_black_knight_out__attack.png",
+      "visualReviewed": false,
+      "visualNotes": ""
+    },
+    {
+      "unit": "chr_bomber_out",
+      "batch": 3,
+      "status": "needs_manual_plan",
+      "flags": [
+        "auto_plan"
+      ],
+      "moveSheet": "tmp/direction_sheets/chr_bomber_out__move.png",
+      "attackSheet": "tmp/direction_sheets/chr_bomber_out__attack.png",
+      "visualReviewed": false,
+      "visualNotes": ""
+    },
+    {
+      "unit": "chr_bowler_out",
+      "batch": 3,
+      "status": "needs_manual_plan",
+      "flags": [
+        "auto_plan"
+      ],
+      "moveSheet": "tmp/direction_sheets/chr_bowler_out__move.png",
+      "attackSheet": "tmp/direction_sheets/chr_bowler_out__attack.png",
+      "visualReviewed": false,
+      "visualNotes": ""
+    },
+    {
+      "unit": "chr_dark_witch_out",
+      "batch": 3,
+      "status": "needs_direction_layout_check",
+      "flags": [
+        "move_interleaved_likely",
+        "attack_interleaved_likely",
+        "auto_plan"
+      ],
+      "moveSheet": "tmp/direction_sheets/chr_dark_witch_out__move.png",
+      "attackSheet": "tmp/direction_sheets/chr_dark_witch_out__attack.png",
+      "visualReviewed": false,
+      "visualNotes": ""
+    },
+    {
+      "unit": "chr_electro_wizard_out",
+      "batch": 3,
+      "status": "needs_manual_plan",
+      "flags": [
+        "auto_plan"
+      ],
+      "moveSheet": "tmp/direction_sheets/chr_electro_wizard_out__move.png",
+      "attackSheet": "tmp/direction_sheets/chr_electro_wizard_out__attack.png",
+      "visualReviewed": false,
+      "visualNotes": ""
+    },
+    {
+      "unit": "chr_fire_firespirit_out",
+      "batch": 3,
+      "status": "needs_manual_plan",
+      "flags": [
+        "auto_plan"
+      ],
+      "moveSheet": "tmp/direction_sheets/chr_fire_firespirit_out__move.png",
+      "attackSheet": "tmp/direction_sheets/chr_fire_firespirit_out__attack.png",
+      "visualReviewed": false,
+      "visualNotes": ""
+    },
+    {
+      "unit": "chr_flying_machine_out",
+      "batch": 3,
+      "status": "needs_direction_layout_check",
+      "flags": [
+        "move_interleaved_likely",
+        "attack_interleaved_likely",
+        "auto_plan"
+      ],
+      "moveSheet": "tmp/direction_sheets/chr_flying_machine_out__move.png",
+      "attackSheet": "tmp/direction_sheets/chr_flying_machine_out__attack.png",
+      "visualReviewed": false,
+      "visualNotes": ""
+    },
+    {
+      "unit": "chr_giant_out",
+      "batch": 3,
+      "status": "needs_manual_plan",
+      "flags": [
+        "auto_plan"
+      ],
+      "moveSheet": "tmp/direction_sheets/chr_giant_out__move.png",
+      "attackSheet": "tmp/direction_sheets/chr_giant_out__attack.png",
+      "visualReviewed": false,
+      "visualNotes": ""
+    },
+    {
+      "unit": "chr_giant_skeleton_out",
+      "batch": 3,
+      "status": "needs_manual_plan",
+      "flags": [
+        "auto_plan"
+      ],
+      "moveSheet": "tmp/direction_sheets/chr_giant_skeleton_out__move.png",
+      "attackSheet": "tmp/direction_sheets/chr_giant_skeleton_out__attack.png",
+      "visualReviewed": false,
+      "visualNotes": ""
+    },
+    {
+      "unit": "chr_goblin_archer_out",
+      "batch": 3,
+      "status": "needs_manual_plan",
+      "flags": [
+        "auto_plan"
+      ],
+      "moveSheet": "tmp/direction_sheets/chr_goblin_archer_out__move.png",
+      "attackSheet": "tmp/direction_sheets/chr_goblin_archer_out__attack.png",
+      "visualReviewed": false,
+      "visualNotes": ""
+    },
+    {
+      "unit": "chr_goblin_blowdart_out",
+      "batch": 3,
+      "status": "needs_manual_plan",
+      "flags": [
+        "auto_plan"
+      ],
+      "moveSheet": "tmp/direction_sheets/chr_goblin_blowdart_out__move.png",
+      "attackSheet": "tmp/direction_sheets/chr_goblin_blowdart_out__attack.png",
+      "visualReviewed": false,
+      "visualNotes": ""
+    },
+    {
+      "unit": "chr_goblin_out",
+      "batch": 4,
+      "status": "verified",
+      "flags": [],
+      "moveSheet": "tmp/direction_sheets/chr_goblin_out__move.png",
+      "attackSheet": "tmp/direction_sheets/chr_goblin_out__attack.png",
+      "visualReviewed": false,
+      "visualNotes": ""
+    },
+    {
+      "unit": "chr_goblin_referee_out",
+      "batch": 4,
+      "status": "needs_manual_plan",
+      "flags": [
+        "auto_plan"
+      ],
+      "moveSheet": "tmp/direction_sheets/chr_goblin_referee_out__move.png",
+      "attackSheet": "tmp/direction_sheets/chr_goblin_referee_out__attack.png",
+      "visualReviewed": false,
+      "visualNotes": ""
+    },
+    {
+      "unit": "chr_golem_out",
+      "batch": 4,
+      "status": "verified",
+      "flags": [],
+      "moveSheet": "tmp/direction_sheets/chr_golem_out__move.png",
+      "attackSheet": "tmp/direction_sheets/chr_golem_out__attack.png",
+      "visualReviewed": false,
+      "visualNotes": ""
+    },
+    {
+      "unit": "chr_golemite_out",
+      "batch": 4,
+      "status": "needs_manual_plan",
+      "flags": [
+        "auto_plan"
+      ],
+      "moveSheet": "tmp/direction_sheets/chr_golemite_out__move.png",
+      "attackSheet": "tmp/direction_sheets/chr_golemite_out__attack.png",
+      "visualReviewed": false,
+      "visualNotes": ""
+    },
+    {
+      "unit": "chr_hog_rider_out",
+      "batch": 4,
+      "status": "needs_manual_plan",
+      "flags": [
+        "auto_plan"
+      ],
+      "moveSheet": "tmp/direction_sheets/chr_hog_rider_out__move.png",
+      "attackSheet": "tmp/direction_sheets/chr_hog_rider_out__attack.png",
+      "visualReviewed": false,
+      "visualNotes": ""
+    },
+    {
+      "unit": "chr_ice_spirits_out",
+      "batch": 4,
+      "status": "needs_manual_plan",
+      "flags": [
+        "auto_plan"
+      ],
+      "moveSheet": "tmp/direction_sheets/chr_ice_spirits_out__move.png",
+      "attackSheet": "tmp/direction_sheets/chr_ice_spirits_out__attack.png",
+      "visualReviewed": false,
+      "visualNotes": ""
+    },
+    {
+      "unit": "chr_ice_wizard_out",
+      "batch": 4,
+      "status": "verified",
+      "flags": [],
+      "moveSheet": "tmp/direction_sheets/chr_ice_wizard_out__move.png",
+      "attackSheet": "tmp/direction_sheets/chr_ice_wizard_out__attack.png",
+      "visualReviewed": false,
+      "visualNotes": ""
+    },
+    {
+      "unit": "chr_knight_out",
+      "batch": 4,
+      "status": "verified",
+      "flags": [],
+      "moveSheet": "tmp/direction_sheets/chr_knight_out__move.png",
+      "attackSheet": "tmp/direction_sheets/chr_knight_out__attack.png",
+      "visualReviewed": false,
+      "visualNotes": ""
+    },
+    {
+      "unit": "chr_lava_hound_out",
+      "batch": 4,
+      "status": "needs_manual_plan",
+      "flags": [
+        "auto_plan"
+      ],
+      "moveSheet": "tmp/direction_sheets/chr_lava_hound_out__move.png",
+      "attackSheet": "tmp/direction_sheets/chr_lava_hound_out__attack.png",
+      "visualReviewed": false,
+      "visualNotes": ""
+    },
+    {
+      "unit": "chr_lava_pups_out",
+      "batch": 4,
+      "status": "needs_manual_plan",
+      "flags": [
+        "auto_plan"
+      ],
+      "moveSheet": "tmp/direction_sheets/chr_lava_pups_out__move.png",
+      "attackSheet": "tmp/direction_sheets/chr_lava_pups_out__attack.png",
+      "visualReviewed": false,
+      "visualNotes": ""
+    },
+    {
+      "unit": "chr_mega_knight_out",
+      "batch": 5,
+      "status": "needs_manual_plan",
+      "flags": [
+        "auto_plan"
+      ],
+      "moveSheet": "tmp/direction_sheets/chr_mega_knight_out__move.png",
+      "attackSheet": "tmp/direction_sheets/chr_mega_knight_out__attack.png",
+      "visualReviewed": false,
+      "visualNotes": ""
+    },
+    {
+      "unit": "chr_mega_minion_out",
+      "batch": 5,
+      "status": "verified",
+      "flags": [],
+      "moveSheet": "tmp/direction_sheets/chr_mega_minion_out__move.png",
+      "attackSheet": "tmp/direction_sheets/chr_mega_minion_out__attack.png",
+      "visualReviewed": false,
+      "visualNotes": ""
+    },
+    {
+      "unit": "chr_miner_out",
+      "batch": 5,
+      "status": "needs_manual_plan",
+      "flags": [
+        "auto_plan"
+      ],
+      "moveSheet": "tmp/direction_sheets/chr_miner_out__move.png",
+      "attackSheet": "tmp/direction_sheets/chr_miner_out__attack.png",
+      "visualReviewed": false,
+      "visualNotes": ""
+    },
+    {
+      "unit": "chr_mini_pekka_out",
+      "batch": 5,
+      "status": "needs_manual_plan",
+      "flags": [
+        "auto_plan"
+      ],
+      "moveSheet": "tmp/direction_sheets/chr_mini_pekka_out__move.png",
+      "attackSheet": "tmp/direction_sheets/chr_mini_pekka_out__attack.png",
+      "visualReviewed": false,
+      "visualNotes": ""
+    },
+    {
+      "unit": "chr_minion_out",
+      "batch": 5,
+      "status": "needs_manual_plan",
+      "flags": [
+        "auto_plan"
+      ],
+      "moveSheet": "tmp/direction_sheets/chr_minion_out__move.png",
+      "attackSheet": "tmp/direction_sheets/chr_minion_out__attack.png",
+      "visualReviewed": false,
+      "visualNotes": ""
+    },
+    {
+      "unit": "chr_movingcannon_out",
+      "batch": 5,
+      "status": "verified",
+      "flags": [],
+      "moveSheet": "tmp/direction_sheets/chr_movingcannon_out__move.png",
+      "attackSheet": "tmp/direction_sheets/chr_movingcannon_out__attack.png",
+      "visualReviewed": false,
+      "visualNotes": ""
+    },
+    {
+      "unit": "chr_musketeer_out",
+      "batch": 5,
+      "status": "needs_manual_plan",
+      "flags": [
+        "auto_plan"
+      ],
+      "moveSheet": "tmp/direction_sheets/chr_musketeer_out__move.png",
+      "attackSheet": "tmp/direction_sheets/chr_musketeer_out__attack.png",
+      "visualReviewed": false,
+      "visualNotes": ""
+    },
+    {
+      "unit": "chr_pekka_out",
+      "batch": 5,
+      "status": "needs_manual_plan",
+      "flags": [
+        "auto_plan"
+      ],
+      "moveSheet": "tmp/direction_sheets/chr_pekka_out__move.png",
+      "attackSheet": "tmp/direction_sheets/chr_pekka_out__attack.png",
+      "visualReviewed": false,
+      "visualNotes": ""
+    },
+    {
+      "unit": "chr_prince_out",
+      "batch": 5,
+      "status": "needs_manual_plan",
+      "flags": [
+        "auto_plan"
+      ],
+      "moveSheet": "tmp/direction_sheets/chr_prince_out__move.png",
+      "attackSheet": "tmp/direction_sheets/chr_prince_out__attack.png",
+      "visualReviewed": false,
+      "visualNotes": ""
+    },
+    {
+      "unit": "chr_princess_out",
+      "batch": 5,
+      "status": "needs_manual_plan",
+      "flags": [
+        "auto_plan"
+      ],
+      "moveSheet": "tmp/direction_sheets/chr_princess_out__move.png",
+      "attackSheet": "tmp/direction_sheets/chr_princess_out__attack.png",
+      "visualReviewed": false,
+      "visualNotes": ""
+    },
+    {
+      "unit": "chr_rage_barbarian_out",
+      "batch": 6,
+      "status": "needs_manual_plan",
+      "flags": [
+        "auto_plan"
+      ],
+      "moveSheet": "tmp/direction_sheets/chr_rage_barbarian_out__move.png",
+      "attackSheet": "tmp/direction_sheets/chr_rage_barbarian_out__attack.png",
+      "visualReviewed": false,
+      "visualNotes": ""
+    },
+    {
+      "unit": "chr_royal_giant_out",
+      "batch": 6,
+      "status": "needs_manual_plan",
+      "flags": [
+        "auto_plan"
+      ],
+      "moveSheet": "tmp/direction_sheets/chr_royal_giant_out__move.png",
+      "attackSheet": "tmp/direction_sheets/chr_royal_giant_out__attack.png",
+      "visualReviewed": false,
+      "visualNotes": ""
+    },
+    {
+      "unit": "chr_skeleton_balloon_out",
+      "batch": 6,
+      "status": "needs_manual_plan",
+      "flags": [
+        "auto_plan"
+      ],
+      "moveSheet": "tmp/direction_sheets/chr_skeleton_balloon_out__move.png",
+      "attackSheet": "tmp/direction_sheets/chr_skeleton_balloon_out__attack.png",
+      "visualReviewed": false,
+      "visualNotes": ""
+    },
+    {
+      "unit": "chr_skeleton_out",
+      "batch": 6,
+      "status": "needs_manual_plan",
+      "flags": [
+        "auto_plan"
+      ],
+      "moveSheet": "tmp/direction_sheets/chr_skeleton_out__move.png",
+      "attackSheet": "tmp/direction_sheets/chr_skeleton_out__attack.png",
+      "visualReviewed": false,
+      "visualNotes": ""
+    },
+    {
+      "unit": "chr_skeleton_warrior_out",
+      "batch": 6,
+      "status": "needs_manual_plan",
+      "flags": [
+        "auto_plan"
+      ],
+      "moveSheet": "tmp/direction_sheets/chr_skeleton_warrior_out__move.png",
+      "attackSheet": "tmp/direction_sheets/chr_skeleton_warrior_out__attack.png",
+      "visualReviewed": false,
+      "visualNotes": ""
+    },
+    {
+      "unit": "chr_snowman_out",
+      "batch": 6,
+      "status": "needs_direction_layout_check",
+      "flags": [
+        "move_interleaved_likely",
+        "attack_interleaved_likely",
+        "auto_plan"
+      ],
+      "moveSheet": "tmp/direction_sheets/chr_snowman_out__move.png",
+      "attackSheet": "tmp/direction_sheets/chr_snowman_out__attack.png",
+      "visualReviewed": false,
+      "visualNotes": ""
+    },
+    {
+      "unit": "chr_valkyrie_out",
+      "batch": 6,
+      "status": "needs_manual_plan",
+      "flags": [
+        "auto_plan"
+      ],
+      "moveSheet": "tmp/direction_sheets/chr_valkyrie_out__move.png",
+      "attackSheet": "tmp/direction_sheets/chr_valkyrie_out__attack.png",
+      "visualReviewed": false,
+      "visualNotes": ""
+    },
+    {
+      "unit": "chr_witch_out",
+      "batch": 6,
+      "status": "verified",
+      "flags": [],
+      "moveSheet": "tmp/direction_sheets/chr_witch_out__move.png",
+      "attackSheet": "tmp/direction_sheets/chr_witch_out__attack.png",
+      "visualReviewed": false,
+      "visualNotes": ""
+    },
+    {
+      "unit": "chr_wizard_out",
+      "batch": 6,
+      "status": "needs_manual_plan",
+      "flags": [
+        "auto_plan"
+      ],
+      "moveSheet": "tmp/direction_sheets/chr_wizard_out__move.png",
+      "attackSheet": "tmp/direction_sheets/chr_wizard_out__attack.png",
+      "visualReviewed": false,
+      "visualNotes": ""
+    },
+    {
+      "unit": "chr_zap_machine_out",
+      "batch": 6,
+      "status": "needs_manual_plan",
+      "flags": [
+        "auto_plan"
+      ],
+      "moveSheet": "tmp/direction_sheets/chr_zap_machine_out__move.png",
+      "attackSheet": "tmp/direction_sheets/chr_zap_machine_out__attack.png",
+      "visualReviewed": false,
+      "visualNotes": ""
+    }
+  ]
+}

@@ -1,0 +1,392 @@
+[
+  {
+    "cardId": "card_001",
+    "evolutionId": "card_001_evo",
+    "unlockLevel": 10,
+    "requirements": {
+      "shards": 50,
+      "gold": 5000,
+      "questId": "evo_quest_card_001"
+    }
+  },
+  {
+    "cardId": "card_002",
+    "evolutionId": "card_002_evo",
+    "unlockLevel": 10,
+    "requirements": {
+      "shards": 50,
+      "gold": 5000,
+      "questId": "evo_quest_card_002"
+    }
+  },
+  {
+    "cardId": "card_004",
+    "evolutionId": "card_004_evo",
+    "unlockLevel": 11,
+    "requirements": {
+      "shards": 50,
+      "gold": 5000,
+      "questId": "evo_quest_card_004"
+    }
+  },
+  {
+    "cardId": "card_006",
+    "evolutionId": "card_006_evo",
+    "unlockLevel": 11,
+    "requirements": {
+      "shards": 50,
+      "gold": 5000,
+      "questId": "evo_quest_card_006"
+    }
+  },
+  {
+    "cardId": "card_008",
+    "evolutionId": "card_008_evo",
+    "unlockLevel": 12,
+    "requirements": {
+      "shards": 50,
+      "gold": 5000,
+      "questId": "evo_quest_card_008"
+    }
+  },
+  {
+    "cardId": "card_028",
+    "evolutionId": "card_028_evo",
+    "unlockLevel": 12,
+    "requirements": {
+      "shards": 50,
+      "gold": 5000,
+      "questId": "evo_quest_card_028"
+    }
+  },
+  {
+    "cardId": "card_030",
+    "evolutionId": "card_030_evo",
+    "unlockLevel": 13,
+    "requirements": {
+      "shards": 50,
+      "gold": 5000,
+      "questId": "evo_quest_card_030"
+    }
+  },
+  {
+    "cardId": "card_036",
+    "evolutionId": "card_036_evo",
+    "unlockLevel": 12,
+    "requirements": {
+      "shards": 50,
+      "gold": 5000,
+      "questId": "evo_quest_card_036"
+    }
+  },
+  {
+    "cardId": "card_042",
+    "evolutionId": "card_042_evo",
+    "unlockLevel": 12,
+    "requirements": {
+      "shards": 50,
+      "gold": 5000,
+      "questId": "evo_quest_card_042"
+    }
+  },
+  {
+    "cardId": "card_052",
+    "evolutionId": "card_052_evo",
+    "unlockLevel": 12,
+    "requirements": {
+      "shards": 50,
+      "gold": 5000,
+      "questId": "evo_quest_card_052"
+    }
+  },
+  {
+    "cardId": "card_054",
+    "evolutionId": "card_054_evo",
+    "unlockLevel": 13,
+    "requirements": {
+      "shards": 50,
+      "gold": 5000,
+      "questId": "evo_quest_card_054"
+    }
+  },
+  {
+    "cardId": "card_060",
+    "evolutionId": "card_060_evo",
+    "unlockLevel": 12,
+    "requirements": {
+      "shards": 50,
+      "gold": 5000,
+      "questId": "evo_quest_card_060"
+    }
+  },
+  {
+    "cardId": "card_064",
+    "evolutionId": "card_064_evo",
+    "unlockLevel": 12,
+    "requirements": {
+      "shards": 50,
+      "gold": 5000,
+      "questId": "evo_quest_card_064"
+    }
+  },
+  {
+    "cardId": "card_066",
+    "evolutionId": "card_066_evo",
+    "unlockLevel": 13,
+    "requirements": {
+      "shards": 50,
+      "gold": 5000,
+      "questId": "evo_quest_card_066"
+    }
+  },
+  {
+    "cardId": "card_073",
+    "evolutionId": "card_073_evo",
+    "unlockLevel": 12,
+    "requirements": {
+      "shards": 50,
+      "gold": 5000,
+      "questId": "evo_quest_card_073"
+    }
+  },
+  {
+    "cardId": "card_074",
+    "evolutionId": "card_074_evo",
+    "unlockLevel": 13,
+    "requirements": {
+      "shards": 50,
+      "gold": 5000,
+      "questId": "evo_quest_card_074"
+    }
+  },
+  {
+    "cardId": "card_075",
+    "evolutionId": "card_075_evo",
+    "unlockLevel": 12,
+    "requirements": {
+      "shards": 50,
+      "gold": 5000,
+      "questId": "evo_quest_card_075"
+    }
+  },
+  {
+    "cardId": "card_079",
+    "evolutionId": "card_079_evo",
+    "unlockLevel": 13,
+    "requirements": {
+      "shards": 50,
+      "gold": 5000,
+      "questId": "evo_quest_card_079"
+    }
+  },
+  {
+    "cardId": "card_080",
+    "evolutionId": "card_080_evo",
+    "unlockLevel": 12,
+    "requirements": {
+      "shards": 50,
+      "gold": 5000,
+      "questId": "evo_quest_card_080"
+    }
+  },
+  {
+    "cardId": "card_083",
+    "evolutionId": "card_083_evo",
+    "unlockLevel": 12,
+    "requirements": {
+      "shards": 50,
+      "gold": 5000,
+      "questId": "evo_quest_card_083"
+    }
+  },
+  {
+    "cardId": "card_085",
+    "evolutionId": "card_085_evo",
+    "unlockLevel": 12,
+    "requirements": {
+      "shards": 50,
+      "gold": 5000,
+      "questId": "evo_quest_card_085"
+    }
+  },
+  {
+    "cardId": "card_090",
+    "evolutionId": "card_090_evo",
+    "unlockLevel": 13,
+    "requirements": {
+      "shards": 50,
+      "gold": 5000,
+      "questId": "evo_quest_card_090"
+    }
+  },
+  {
+    "cardId": "card_095",
+    "evolutionId": "card_095_evo",
+    "unlockLevel": 12,
+    "requirements": {
+      "shards": 50,
+      "gold": 5000,
+      "questId": "evo_quest_card_095"
+    }
+  },
+  {
+    "cardId": "card_099",
+    "evolutionId": "card_099_evo",
+    "unlockLevel": 12,
+    "requirements": {
+      "shards": 50,
+      "gold": 5000,
+      "questId": "evo_quest_card_099"
+    }
+  },
+  {
+    "cardId": "card_102",
+    "evolutionId": "card_102_evo",
+    "unlockLevel": 13,
+    "requirements": {
+      "shards": 50,
+      "gold": 5000,
+      "questId": "evo_quest_card_102"
+    }
+  },
+  {
+    "cardId": "card_103",
+    "evolutionId": "card_103_evo",
+    "unlockLevel": 12,
+    "requirements": {
+      "shards": 50,
+      "gold": 5000,
+      "questId": "evo_quest_card_103"
+    }
+  },
+  {
+    "cardId": "card_104",
+    "evolutionId": "card_104_evo",
+    "unlockLevel": 14,
+    "requirements": {
+      "shards": 50,
+      "gold": 5000,
+      "questId": "evo_quest_card_104"
+    }
+  },
+  {
+    "cardId": "card_108",
+    "evolutionId": "card_108_evo",
+    "unlockLevel": 13,
+    "requirements": {
+      "shards": 50,
+      "gold": 5000,
+      "questId": "evo_quest_card_108"
+    }
+  },
+  {
+    "cardId": "card_110",
+    "evolutionId": "card_110_evo",
+    "unlockLevel": 12,
+    "requirements": {
+      "shards": 50,
+      "gold": 5000,
+      "questId": "evo_quest_card_110"
+    }
+  },
+  {
+    "cardId": "card_113",
+    "evolutionId": "card_113_evo",
+    "unlockLevel": 12,
+    "requirements": {
+      "shards": 50,
+      "gold": 5000,
+      "questId": "evo_quest_card_113"
+    }
+  },
+  {
+    "cardId": "card_116",
+    "evolutionId": "card_116_evo",
+    "unlockLevel": 14,
+    "requirements": {
+      "shards": 50,
+      "gold": 5000,
+      "questId": "evo_quest_card_116"
+    }
+  },
+  {
+    "cardId": "card_117",
+    "evolutionId": "card_117_evo",
+    "unlockLevel": 12,
+    "requirements": {
+      "shards": 50,
+      "gold": 5000,
+      "questId": "evo_quest_card_117"
+    }
+  },
+  {
+    "cardId": "card_119",
+    "evolutionId": "card_119_evo",
+    "unlockLevel": 13,
+    "requirements": {
+      "shards": 50,
+      "gold": 5000,
+      "questId": "evo_quest_card_119"
+    }
+  },
+  {
+    "cardId": "card_120",
+    "evolutionId": "card_120_evo",
+    "unlockLevel": 15,
+    "requirements": {
+      "shards": 50,
+      "gold": 5000,
+      "questId": "evo_quest_card_120"
+    }
+  },
+  {
+    "cardId": "card_121",
+    "evolutionId": "card_121_evo",
+    "unlockLevel": 12,
+    "requirements": {
+      "shards": 50,
+      "gold": 5000,
+      "questId": "evo_quest_card_121"
+    }
+  },
+  {
+    "cardId": "card_122",
+    "evolutionId": "card_122_evo",
+    "unlockLevel": 13,
+    "requirements": {
+      "shards": 50,
+      "gold": 5000,
+      "questId": "evo_quest_card_122"
+    }
+  },
+  {
+    "cardId": "card_123",
+    "evolutionId": "card_123_evo",
+    "unlockLevel": 14,
+    "requirements": {
+      "shards": 50,
+      "gold": 5000,
+      "questId": "evo_quest_card_123"
+    }
+  },
+  {
+    "cardId": "card_124",
+    "evolutionId": "card_124_evo",
+    "unlockLevel": 12,
+    "requirements": {
+      "shards": 50,
+      "gold": 5000,
+      "questId": "evo_quest_card_124"
+    }
+  },
+  {
+    "cardId": "card_125",
+    "evolutionId": "card_125_evo",
+    "unlockLevel": 15,
+    "requirements": {
+      "shards": 50,
+      "gold": 5000,
+      "questId": "evo_quest_card_125"
+    }
+  }
+]

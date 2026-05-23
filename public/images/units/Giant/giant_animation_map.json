@@ -1,0 +1,77 @@
+﻿{
+    "unit":  "giant",
+    "directions":  {
+                       "attack_front_00":  "facing front (0 deg)",
+                       "attack_front_right_15":  "front-right attack (15 deg)",
+                       "attack_front_right_45":  "front-right attack (45 deg)",
+                       "attack_right_90":  "side attack (right 90 deg)",
+                       "hit_tower":  "impact/hit reaction at tower",
+                       "move_back_00":  "moving away from camera (back 0 deg)",
+                       "move_back_right_15_turn":  "turning from back toward right (15 deg)",
+                       "move_back_right_30":  "back-right movement (30 deg)",
+                       "move_back_right_45":  "back-right movement (45 deg)",
+                       "move_right_90":  "right-side movement (90 deg)"
+                   },
+    "folders":  [
+                    {
+                        "name":  "attack_front_00",
+                        "frameCount":  10,
+                        "firstFrame":  "frame_000.png",
+                        "lastFrame":  "frame_009.png"
+                    },
+                    {
+                        "name":  "attack_front_right_15",
+                        "frameCount":  9,
+                        "firstFrame":  "frame_000.png",
+                        "lastFrame":  "frame_008.png"
+                    },
+                    {
+                        "name":  "attack_front_right_45",
+                        "frameCount":  10,
+                        "firstFrame":  "frame_000.png",
+                        "lastFrame":  "frame_009.png"
+                    },
+                    {
+                        "name":  "attack_right_90",
+                        "frameCount":  11,
+                        "firstFrame":  "frame_000.png",
+                        "lastFrame":  "frame_010.png"
+                    },
+                    {
+                        "name":  "hit_tower",
+                        "frameCount":  10,
+                        "firstFrame":  "frame_000.png",
+                        "lastFrame":  "frame_009.png"
+                    },
+                    {
+                        "name":  "move_back_00",
+                        "frameCount":  29,
+                        "firstFrame":  "frame_000.png",
+                        "lastFrame":  "frame_028.png"
+                    },
+                    {
+                        "name":  "move_back_right_15_turn",
+                        "frameCount":  16,
+                        "firstFrame":  "frame_000.png",
+                        "lastFrame":  "frame_015.png"
+                    },
+                    {
+                        "name":  "move_back_right_30",
+                        "frameCount":  16,
+                        "firstFrame":  "frame_000.png",
+                        "lastFrame":  "frame_015.png"
+                    },
+                    {
+                        "name":  "move_back_right_45",
+                        "frameCount":  16,
+                        "firstFrame":  "frame_000.png",
+                        "lastFrame":  "frame_015.png"
+                    },
+                    {
+                        "name":  "move_right_90",
+                        "frameCount":  31,
+                        "firstFrame":  "frame_000.png",
+                        "lastFrame":  "frame_030.png"
+                    }
+                ]
+}

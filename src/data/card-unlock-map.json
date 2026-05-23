@@ -1,0 +1,1006 @@
+{
+  "version": 1,
+  "totalCards": 125,
+  "schedule": [
+    {
+      "cardId": "card_001",
+      "globalLevel": 0,
+      "worldId": "greenhaven_forest",
+      "worldLevel": 0,
+      "trigger": "starter",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_002",
+      "globalLevel": 0,
+      "worldId": "greenhaven_forest",
+      "worldLevel": 0,
+      "trigger": "starter",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_003",
+      "globalLevel": 0,
+      "worldId": "greenhaven_forest",
+      "worldLevel": 0,
+      "trigger": "starter",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_004",
+      "globalLevel": 0,
+      "worldId": "greenhaven_forest",
+      "worldLevel": 0,
+      "trigger": "starter",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_005",
+      "globalLevel": 0,
+      "worldId": "greenhaven_forest",
+      "worldLevel": 0,
+      "trigger": "starter",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_006",
+      "globalLevel": 0,
+      "worldId": "greenhaven_forest",
+      "worldLevel": 0,
+      "trigger": "starter",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_007",
+      "globalLevel": 0,
+      "worldId": "greenhaven_forest",
+      "worldLevel": 0,
+      "trigger": "starter",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_008",
+      "globalLevel": 0,
+      "worldId": "greenhaven_forest",
+      "worldLevel": 0,
+      "trigger": "starter",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_009",
+      "globalLevel": 2,
+      "worldId": "greenhaven_forest",
+      "worldLevel": 2,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_010",
+      "globalLevel": 3,
+      "worldId": "greenhaven_forest",
+      "worldLevel": 3,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_011",
+      "globalLevel": 4,
+      "worldId": "greenhaven_forest",
+      "worldLevel": 4,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_012",
+      "globalLevel": 5,
+      "worldId": "greenhaven_forest",
+      "worldLevel": 5,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_013",
+      "globalLevel": 5,
+      "worldId": "greenhaven_forest",
+      "worldLevel": 5,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_014",
+      "globalLevel": 6,
+      "worldId": "greenhaven_forest",
+      "worldLevel": 6,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_015",
+      "globalLevel": 6,
+      "worldId": "greenhaven_forest",
+      "worldLevel": 6,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_016",
+      "globalLevel": 7,
+      "worldId": "greenhaven_forest",
+      "worldLevel": 7,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_017",
+      "globalLevel": 7,
+      "worldId": "greenhaven_forest",
+      "worldLevel": 7,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_018",
+      "globalLevel": 8,
+      "worldId": "greenhaven_forest",
+      "worldLevel": 8,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_019",
+      "globalLevel": 8,
+      "worldId": "greenhaven_forest",
+      "worldLevel": 8,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_020",
+      "globalLevel": 9,
+      "worldId": "greenhaven_forest",
+      "worldLevel": 9,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_021",
+      "globalLevel": 90,
+      "worldId": "ember_volcano",
+      "worldLevel": 10,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_022",
+      "globalLevel": 90,
+      "worldId": "ember_volcano",
+      "worldLevel": 10,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_023",
+      "globalLevel": 91,
+      "worldId": "ember_volcano",
+      "worldLevel": 11,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_024",
+      "globalLevel": 91,
+      "worldId": "ember_volcano",
+      "worldLevel": 11,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_025",
+      "globalLevel": 92,
+      "worldId": "ember_volcano",
+      "worldLevel": 12,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_026",
+      "globalLevel": 92,
+      "worldId": "ember_volcano",
+      "worldLevel": 12,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_027",
+      "globalLevel": 93,
+      "worldId": "ember_volcano",
+      "worldLevel": 13,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_028",
+      "globalLevel": 93,
+      "worldId": "ember_volcano",
+      "worldLevel": 13,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_029",
+      "globalLevel": 94,
+      "worldId": "ember_volcano",
+      "worldLevel": 14,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_030",
+      "globalLevel": 95,
+      "worldId": "ember_volcano",
+      "worldLevel": 15,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_031",
+      "globalLevel": 95,
+      "worldId": "ember_volcano",
+      "worldLevel": 15,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_032",
+      "globalLevel": 96,
+      "worldId": "ember_volcano",
+      "worldLevel": 16,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_033",
+      "globalLevel": 176,
+      "worldId": "frostfang_kingdom",
+      "worldLevel": 16,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_034",
+      "globalLevel": 177,
+      "worldId": "frostfang_kingdom",
+      "worldLevel": 17,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_035",
+      "globalLevel": 177,
+      "worldId": "frostfang_kingdom",
+      "worldLevel": 17,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_036",
+      "globalLevel": 178,
+      "worldId": "frostfang_kingdom",
+      "worldLevel": 18,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_037",
+      "globalLevel": 178,
+      "worldId": "frostfang_kingdom",
+      "worldLevel": 18,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_038",
+      "globalLevel": 179,
+      "worldId": "frostfang_kingdom",
+      "worldLevel": 19,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_039",
+      "globalLevel": 179,
+      "worldId": "frostfang_kingdom",
+      "worldLevel": 19,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_040",
+      "globalLevel": 180,
+      "worldId": "frostfang_kingdom",
+      "worldLevel": 20,
+      "trigger": "mini_boss",
+      "presentation": "dramatic"
+    },
+    {
+      "cardId": "card_041",
+      "globalLevel": 180,
+      "worldId": "frostfang_kingdom",
+      "worldLevel": 20,
+      "trigger": "mini_boss",
+      "presentation": "dramatic"
+    },
+    {
+      "cardId": "card_042",
+      "globalLevel": 181,
+      "worldId": "frostfang_kingdom",
+      "worldLevel": 21,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_043",
+      "globalLevel": 181,
+      "worldId": "frostfang_kingdom",
+      "worldLevel": 21,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_044",
+      "globalLevel": 182,
+      "worldId": "frostfang_kingdom",
+      "worldLevel": 22,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_045",
+      "globalLevel": 262,
+      "worldId": "sandspire_desert",
+      "worldLevel": 22,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_046",
+      "globalLevel": 263,
+      "worldId": "sandspire_desert",
+      "worldLevel": 23,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_047",
+      "globalLevel": 263,
+      "worldId": "sandspire_desert",
+      "worldLevel": 23,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_048",
+      "globalLevel": 264,
+      "worldId": "sandspire_desert",
+      "worldLevel": 24,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_049",
+      "globalLevel": 264,
+      "worldId": "sandspire_desert",
+      "worldLevel": 24,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_050",
+      "globalLevel": 265,
+      "worldId": "sandspire_desert",
+      "worldLevel": 25,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_051",
+      "globalLevel": 265,
+      "worldId": "sandspire_desert",
+      "worldLevel": 25,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_052",
+      "globalLevel": 266,
+      "worldId": "sandspire_desert",
+      "worldLevel": 26,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_053",
+      "globalLevel": 266,
+      "worldId": "sandspire_desert",
+      "worldLevel": 26,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_054",
+      "globalLevel": 267,
+      "worldId": "sandspire_desert",
+      "worldLevel": 27,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_055",
+      "globalLevel": 267,
+      "worldId": "sandspire_desert",
+      "worldLevel": 27,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_056",
+      "globalLevel": 268,
+      "worldId": "sandspire_desert",
+      "worldLevel": 28,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_057",
+      "globalLevel": 348,
+      "worldId": "stormpeak_mountains",
+      "worldLevel": 28,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_058",
+      "globalLevel": 349,
+      "worldId": "stormpeak_mountains",
+      "worldLevel": 29,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_059",
+      "globalLevel": 349,
+      "worldId": "stormpeak_mountains",
+      "worldLevel": 29,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_060",
+      "globalLevel": 350,
+      "worldId": "stormpeak_mountains",
+      "worldLevel": 30,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_061",
+      "globalLevel": 350,
+      "worldId": "stormpeak_mountains",
+      "worldLevel": 30,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_062",
+      "globalLevel": 351,
+      "worldId": "stormpeak_mountains",
+      "worldLevel": 31,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_063",
+      "globalLevel": 351,
+      "worldId": "stormpeak_mountains",
+      "worldLevel": 31,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_064",
+      "globalLevel": 352,
+      "worldId": "stormpeak_mountains",
+      "worldLevel": 32,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_065",
+      "globalLevel": 352,
+      "worldId": "stormpeak_mountains",
+      "worldLevel": 32,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_066",
+      "globalLevel": 353,
+      "worldId": "stormpeak_mountains",
+      "worldLevel": 33,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_067",
+      "globalLevel": 353,
+      "worldId": "stormpeak_mountains",
+      "worldLevel": 33,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_068",
+      "globalLevel": 354,
+      "worldId": "stormpeak_mountains",
+      "worldLevel": 34,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_069",
+      "globalLevel": 434,
+      "worldId": "shadow_realm",
+      "worldLevel": 34,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_070",
+      "globalLevel": 435,
+      "worldId": "shadow_realm",
+      "worldLevel": 35,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_071",
+      "globalLevel": 435,
+      "worldId": "shadow_realm",
+      "worldLevel": 35,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_072",
+      "globalLevel": 436,
+      "worldId": "shadow_realm",
+      "worldLevel": 36,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_073",
+      "globalLevel": 436,
+      "worldId": "shadow_realm",
+      "worldLevel": 36,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_074",
+      "globalLevel": 437,
+      "worldId": "shadow_realm",
+      "worldLevel": 37,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_075",
+      "globalLevel": 437,
+      "worldId": "shadow_realm",
+      "worldLevel": 37,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_076",
+      "globalLevel": 438,
+      "worldId": "shadow_realm",
+      "worldLevel": 38,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_077",
+      "globalLevel": 438,
+      "worldId": "shadow_realm",
+      "worldLevel": 38,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_078",
+      "globalLevel": 439,
+      "worldId": "shadow_realm",
+      "worldLevel": 39,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_079",
+      "globalLevel": 439,
+      "worldId": "shadow_realm",
+      "worldLevel": 39,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_080",
+      "globalLevel": 440,
+      "worldId": "shadow_realm",
+      "worldLevel": 40,
+      "trigger": "mini_boss",
+      "presentation": "dramatic"
+    },
+    {
+      "cardId": "card_081",
+      "globalLevel": 520,
+      "worldId": "crystal_sanctum",
+      "worldLevel": 40,
+      "trigger": "mini_boss",
+      "presentation": "dramatic"
+    },
+    {
+      "cardId": "card_082",
+      "globalLevel": 521,
+      "worldId": "crystal_sanctum",
+      "worldLevel": 41,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_083",
+      "globalLevel": 521,
+      "worldId": "crystal_sanctum",
+      "worldLevel": 41,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_084",
+      "globalLevel": 522,
+      "worldId": "crystal_sanctum",
+      "worldLevel": 42,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_085",
+      "globalLevel": 522,
+      "worldId": "crystal_sanctum",
+      "worldLevel": 42,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_086",
+      "globalLevel": 523,
+      "worldId": "crystal_sanctum",
+      "worldLevel": 43,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_087",
+      "globalLevel": 523,
+      "worldId": "crystal_sanctum",
+      "worldLevel": 43,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_088",
+      "globalLevel": 524,
+      "worldId": "crystal_sanctum",
+      "worldLevel": 44,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_089",
+      "globalLevel": 524,
+      "worldId": "crystal_sanctum",
+      "worldLevel": 44,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_090",
+      "globalLevel": 525,
+      "worldId": "crystal_sanctum",
+      "worldLevel": 45,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_091",
+      "globalLevel": 525,
+      "worldId": "crystal_sanctum",
+      "worldLevel": 45,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_092",
+      "globalLevel": 526,
+      "worldId": "crystal_sanctum",
+      "worldLevel": 46,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_093",
+      "globalLevel": 606,
+      "worldId": "sky_citadel",
+      "worldLevel": 46,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_094",
+      "globalLevel": 607,
+      "worldId": "sky_citadel",
+      "worldLevel": 47,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_095",
+      "globalLevel": 607,
+      "worldId": "sky_citadel",
+      "worldLevel": 47,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_096",
+      "globalLevel": 608,
+      "worldId": "sky_citadel",
+      "worldLevel": 48,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_097",
+      "globalLevel": 608,
+      "worldId": "sky_citadel",
+      "worldLevel": 48,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_098",
+      "globalLevel": 609,
+      "worldId": "sky_citadel",
+      "worldLevel": 49,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_099",
+      "globalLevel": 609,
+      "worldId": "sky_citadel",
+      "worldLevel": 49,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_100",
+      "globalLevel": 610,
+      "worldId": "sky_citadel",
+      "worldLevel": 50,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_101",
+      "globalLevel": 610,
+      "worldId": "sky_citadel",
+      "worldLevel": 50,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_102",
+      "globalLevel": 611,
+      "worldId": "sky_citadel",
+      "worldLevel": 51,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_103",
+      "globalLevel": 611,
+      "worldId": "sky_citadel",
+      "worldLevel": 51,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_104",
+      "globalLevel": 612,
+      "worldId": "sky_citadel",
+      "worldLevel": 52,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_105",
+      "globalLevel": 692,
+      "worldId": "mech_dominion",
+      "worldLevel": 52,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_106",
+      "globalLevel": 693,
+      "worldId": "mech_dominion",
+      "worldLevel": 53,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_107",
+      "globalLevel": 693,
+      "worldId": "mech_dominion",
+      "worldLevel": 53,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_108",
+      "globalLevel": 694,
+      "worldId": "mech_dominion",
+      "worldLevel": 54,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_109",
+      "globalLevel": 694,
+      "worldId": "mech_dominion",
+      "worldLevel": 54,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_110",
+      "globalLevel": 695,
+      "worldId": "mech_dominion",
+      "worldLevel": 55,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_111",
+      "globalLevel": 695,
+      "worldId": "mech_dominion",
+      "worldLevel": 55,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_112",
+      "globalLevel": 696,
+      "worldId": "mech_dominion",
+      "worldLevel": 56,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_113",
+      "globalLevel": 696,
+      "worldId": "mech_dominion",
+      "worldLevel": 56,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_114",
+      "globalLevel": 697,
+      "worldId": "mech_dominion",
+      "worldLevel": 57,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_115",
+      "globalLevel": 697,
+      "worldId": "mech_dominion",
+      "worldLevel": 57,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_116",
+      "globalLevel": 698,
+      "worldId": "mech_dominion",
+      "worldLevel": 58,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_117",
+      "globalLevel": 778,
+      "worldId": "void_dimension",
+      "worldLevel": 58,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_118",
+      "globalLevel": 779,
+      "worldId": "void_dimension",
+      "worldLevel": 59,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_119",
+      "globalLevel": 779,
+      "worldId": "void_dimension",
+      "worldLevel": 59,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_120",
+      "globalLevel": 780,
+      "worldId": "void_dimension",
+      "worldLevel": 60,
+      "trigger": "mini_boss",
+      "presentation": "dramatic"
+    },
+    {
+      "cardId": "card_121",
+      "globalLevel": 780,
+      "worldId": "void_dimension",
+      "worldLevel": 60,
+      "trigger": "mini_boss",
+      "presentation": "dramatic"
+    },
+    {
+      "cardId": "card_122",
+      "globalLevel": 781,
+      "worldId": "void_dimension",
+      "worldLevel": 61,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_123",
+      "globalLevel": 781,
+      "worldId": "void_dimension",
+      "worldLevel": 61,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_124",
+      "globalLevel": 782,
+      "worldId": "void_dimension",
+      "worldLevel": 62,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    },
+    {
+      "cardId": "card_125",
+      "globalLevel": 783,
+      "worldId": "void_dimension",
+      "worldLevel": 63,
+      "trigger": "level_clear",
+      "presentation": "standard"
+    }
+  ]
+}

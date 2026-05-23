@@ -1,0 +1,97 @@
+{
+  "arena_id": "Arena2",
+  "arena_name": "Arena2",
+  "world_id": 1,
+  "chapter_id": 2,
+  "arena_type": "single_lane",
+  "arena_image": "ChatGPT Image May 22, 2026, 01_06_24 PM.png",
+  "dimensions": {
+    "width": 887,
+    "height": 1774
+  },
+  "gameplay": {
+    "lane_count": 1,
+    "bridge_count": 1,
+    "supports_split_paths": false,
+    "supports_air_units": true
+  },
+  "towers": [
+    {
+      "id": "tower_i1cupvewy",
+      "team": "enemy",
+      "type": "core_tower",
+      "x": 447,
+      "y": 164,
+      "radius": 102,
+      "hp": 4000
+    },
+    {
+      "id": "tower_zfi10ehk3",
+      "team": "player",
+      "type": "core_tower",
+      "x": 440,
+      "y": 1493,
+      "radius": 102,
+      "hp": 4000
+    },
+    {
+      "id": "tower_rkhhucmo9",
+      "team": "enemy",
+      "type": "side_tower",
+      "x": 252,
+      "y": 474,
+      "radius": 60,
+      "hp": 4000
+    },
+    {
+      "id": "tower_gj74dz85y",
+      "team": "player",
+      "type": "side_tower",
+      "x": 645,
+      "y": 1102,
+      "radius": 60,
+      "hp": 4000
+    }
+  ],
+  "navigation_paths": [
+    {
+      "id": "path_lwrijnjm2",
+      "team": "ground_units",
+      "nodes": [
+        {
+          "x": 440,
+          "y": 1364
+        },
+        {
+          "x": 440,
+          "y": 247
+        }
+      ]
+    }
+  ],
+  "collision_obstacles": [],
+  "deployment_zones": [
+    {
+      "id": "zone_q3mthe6mv",
+      "team": "player",
+      "shape": "rectangle",
+      "x": 169,
+      "y": 852,
+      "width": 550,
+      "height": 650
+    },
+    {
+      "id": "zone_rml0b7f8k",
+      "team": "player",
+      "shape": "rectangle",
+      "x": 169,
+      "y": 108,
+      "width": 550,
+      "height": 570
+    }
+  ],
+  "hazards": [],
+  "tags": [
+    "draft"
+  ]
+}

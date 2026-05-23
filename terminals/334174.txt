@@ -1,0 +1,137 @@
+---
+pid: 20348
+cwd: "C:\\Users\\yaswa"
+command: "Get-Location; Get-ChildItem -Force -ErrorAction SilentlyContinue | Select-Object -First 30 Name, Mode"
+started_at: 2026-05-15T06:16:33.039Z
+running_for_ms: 46294    
+---
+
+Path          
+----          
+C:\Users\yaswa
+
+Name : .anaconda
+Mode : d-----
+
+
+Name : .android
+Mode : d-----
+
+
+Name : .antigravity
+Mode : d-----
+
+
+Name : .cache
+Mode : d-----
+
+
+Name : .cargo
+Mode : d-----
+
+
+Name : .claude
+Mode : d-----
+
+
+Name : .codex
+Mode : d-----
+
+
+Name : .conda
+Mode : d-----
+
+
+Name : .config
+Mode : d-----
+
+
+Name : .continue
+Mode : d-----
+
+
+Name : .continuum
+Mode : d-----
+
+
+Name : .copilot
+Mode : d-----
+
+
+Name : .cursor
+Mode : d-----
+
+
+Name : .dbus-keyrings
+Mode : d-----
+
+
+Name : .docker
+Mode : d-----
+
+
+Name : .dotnet
+Mode : d-----
+
+
+Name : .expo
+Mode : d-----
+
+
+Name : .fitten
+Mode : d-----
+
+
+Name : .gemini
+Mode : d-----
+
+
+Name : .gradle
+Mode : d-----
+
+
+Name : .great_expectations
+Mode : d-----
+
+
+Name : .idlerc
+Mode : d-----
+
+
+Name : .ipynb_checkpoints
+Mode : d-----
+
+
+Name : .ipython
+Mode : d-----
+
+
+Name : .javacpp
+Mode : d-----
+
+
+Name : .jdks
+Mode : d-----
+
+
+Name : .jupyter
+Mode : d-----
+
+
+Name : .keras
+Mode : d-----
+
+
+Name : .m2
+Mode : d-----
+
+
+Name : .matplotlib
+Mode : d-----
+
+
+---
+exit_code: 0
+elapsed_ms: 49211
+ended_at: 2026-05-15T06:17:22.250Z
+---

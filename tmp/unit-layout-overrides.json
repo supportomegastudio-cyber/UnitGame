@@ -1,0 +1,22 @@
+{
+  "chr_axe_man_out": {
+    "move": "interleaved",
+    "attack": "interleaved"
+  },
+  "chr_dark_witch_out": {
+    "move": "interleaved",
+    "attack": "interleaved"
+  },
+  "chr_flying_machine_out": {
+    "move": "interleaved",
+    "attack": "interleaved"
+  },
+  "chr_snowman_out": {
+    "move": "interleaved",
+    "attack": "interleaved"
+  },
+  "chr_bandit_out": {
+    "move": "interleaved",
+    "attack": "interleaved"
+  }
+}

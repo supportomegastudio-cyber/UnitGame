@@ -1,0 +1,605 @@
+{
+  "generatedAt": "2026-05-16T14:44:51.315210+00:00",
+  "sourceAudit": "tmp/unit-split-audit.json",
+  "totalUnits": 60,
+  "batches": {
+    "size": 10,
+    "count": 6
+  },
+  "units": [
+    {
+      "unit": "building_bomb_tower_out",
+      "status": "needs_manual_plan",
+      "batch": 1,
+      "flags": [
+        "auto_plan"
+      ],
+      "rawFrames": 3,
+      "notes": ""
+    },
+    {
+      "unit": "building_elixir_collector_out",
+      "status": "needs_manual_plan",
+      "batch": 1,
+      "flags": [
+        "auto_plan"
+      ],
+      "rawFrames": 5,
+      "notes": ""
+    },
+    {
+      "unit": "building_firespirit_hut_out",
+      "status": "needs_manual_plan",
+      "batch": 1,
+      "flags": [
+        "auto_plan"
+      ],
+      "rawFrames": 13,
+      "notes": ""
+    },
+    {
+      "unit": "building_goblin_hut_out",
+      "status": "needs_manual_plan",
+      "batch": 1,
+      "flags": [
+        "auto_plan"
+      ],
+      "rawFrames": 5,
+      "notes": ""
+    },
+    {
+      "unit": "building_inferno_tower_out",
+      "status": "needs_manual_plan",
+      "batch": 1,
+      "flags": [
+        "auto_plan"
+      ],
+      "rawFrames": 3,
+      "notes": ""
+    },
+    {
+      "unit": "building_mega_bomb_out",
+      "status": "needs_manual_plan",
+      "batch": 1,
+      "flags": [
+        "auto_plan"
+      ],
+      "rawFrames": 14,
+      "notes": ""
+    },
+    {
+      "unit": "building_mortar_out",
+      "status": "needs_manual_plan",
+      "batch": 1,
+      "flags": [
+        "auto_plan"
+      ],
+      "rawFrames": 10,
+      "notes": ""
+    },
+    {
+      "unit": "building_rage_bottle_out",
+      "status": "needs_manual_plan",
+      "batch": 1,
+      "flags": [
+        "auto_plan"
+      ],
+      "rawFrames": 1,
+      "notes": ""
+    },
+    {
+      "unit": "building_tesla_out",
+      "status": "needs_manual_plan",
+      "batch": 1,
+      "flags": [
+        "auto_plan"
+      ],
+      "rawFrames": 41,
+      "notes": ""
+    },
+    {
+      "unit": "building_tombstone_out",
+      "status": "needs_manual_plan",
+      "batch": 1,
+      "flags": [
+        "auto_plan"
+      ],
+      "rawFrames": 18,
+      "notes": ""
+    },
+    {
+      "unit": "building_xbow_out",
+      "status": "needs_manual_plan",
+      "batch": 2,
+      "flags": [
+        "auto_plan"
+      ],
+      "rawFrames": 21,
+      "notes": ""
+    },
+    {
+      "unit": "chr_archer_out",
+      "status": "verified",
+      "batch": 2,
+      "flags": [],
+      "rawFrames": 252,
+      "notes": ""
+    },
+    {
+      "unit": "chr_axe_man_out",
+      "status": "needs_direction_layout_check",
+      "batch": 2,
+      "flags": [
+        "move_interleaved_likely",
+        "attack_interleaved_likely",
+        "auto_plan"
+      ],
+      "rawFrames": 360,
+      "notes": ""
+    },
+    {
+      "unit": "chr_baby_dragon_out",
+      "status": "needs_manual_plan",
+      "batch": 2,
+      "flags": [
+        "auto_plan"
+      ],
+      "rawFrames": 651,
+      "notes": ""
+    },
+    {
+      "unit": "chr_balloon_out",
+      "status": "needs_layer_check",
+      "batch": 2,
+      "flags": [
+        "move_low_coverage_parts",
+        "attack_low_coverage_parts",
+        "auto_plan"
+      ],
+      "rawFrames": 10,
+      "notes": ""
+    },
+    {
+      "unit": "chr_bandit_out",
+      "status": "needs_manual_plan",
+      "batch": 2,
+      "flags": [
+        "auto_plan"
+      ],
+      "rawFrames": 325,
+      "notes": ""
+    },
+    {
+      "unit": "chr_barbarian_out",
+      "status": "needs_manual_plan",
+      "batch": 2,
+      "flags": [
+        "auto_plan"
+      ],
+      "rawFrames": 1029,
+      "notes": ""
+    },
+    {
+      "unit": "chr_bats_out",
+      "status": "needs_manual_plan",
+      "batch": 2,
+      "flags": [
+        "auto_plan"
+      ],
+      "rawFrames": 90,
+      "notes": ""
+    },
+    {
+      "unit": "chr_battle_ram_out",
+      "status": "needs_manual_plan",
+      "batch": 2,
+      "flags": [
+        "auto_plan"
+      ],
+      "rawFrames": 243,
+      "notes": ""
+    },
+    {
+      "unit": "chr_black_knight_out",
+      "status": "needs_manual_plan",
+      "batch": 2,
+      "flags": [
+        "auto_plan"
+      ],
+      "rawFrames": 1016,
+      "notes": ""
+    },
+    {
+      "unit": "chr_bomber_out",
+      "status": "needs_manual_plan",
+      "batch": 3,
+      "flags": [
+        "auto_plan"
+      ],
+      "rawFrames": 432,
+      "notes": ""
+    },
+    {
+      "unit": "chr_bowler_out",
+      "status": "needs_manual_plan",
+      "batch": 3,
+      "flags": [
+        "auto_plan"
+      ],
+      "rawFrames": 486,
+      "notes": ""
+    },
+    {
+      "unit": "chr_dark_witch_out",
+      "status": "needs_direction_layout_check",
+      "batch": 3,
+      "flags": [
+        "move_interleaved_likely",
+        "attack_interleaved_likely",
+        "auto_plan"
+      ],
+      "rawFrames": 344,
+      "notes": ""
+    },
+    {
+      "unit": "chr_electro_wizard_out",
+      "status": "needs_manual_plan",
+      "batch": 3,
+      "flags": [
+        "auto_plan"
+      ],
+      "rawFrames": 301,
+      "notes": ""
+    },
+    {
+      "unit": "chr_fire_firespirit_out",
+      "status": "needs_manual_plan",
+      "batch": 3,
+      "flags": [
+        "auto_plan"
+      ],
+      "rawFrames": 82,
+      "notes": ""
+    },
+    {
+      "unit": "chr_flying_machine_out",
+      "status": "needs_direction_layout_check",
+      "batch": 3,
+      "flags": [
+        "move_interleaved_likely",
+        "attack_interleaved_likely",
+        "auto_plan"
+      ],
+      "rawFrames": 90,
+      "notes": ""
+    },
+    {
+      "unit": "chr_giant_out",
+      "status": "needs_manual_plan",
+      "batch": 3,
+      "flags": [
+        "auto_plan"
+      ],
+      "rawFrames": 468,
+      "notes": ""
+    },
+    {
+      "unit": "chr_giant_skeleton_out",
+      "status": "needs_manual_plan",
+      "batch": 3,
+      "flags": [
+        "auto_plan"
+      ],
+      "rawFrames": 450,
+      "notes": ""
+    },
+    {
+      "unit": "chr_goblin_archer_out",
+      "status": "needs_manual_plan",
+      "batch": 3,
+      "flags": [
+        "auto_plan"
+      ],
+      "rawFrames": 342,
+      "notes": ""
+    },
+    {
+      "unit": "chr_goblin_blowdart_out",
+      "status": "needs_manual_plan",
+      "batch": 3,
+      "flags": [
+        "auto_plan"
+      ],
+      "rawFrames": 252,
+      "notes": ""
+    },
+    {
+      "unit": "chr_goblin_out",
+      "status": "verified",
+      "batch": 4,
+      "flags": [],
+      "rawFrames": 288,
+      "notes": ""
+    },
+    {
+      "unit": "chr_goblin_referee_out",
+      "status": "needs_manual_plan",
+      "batch": 4,
+      "flags": [
+        "auto_plan"
+      ],
+      "rawFrames": 21,
+      "notes": ""
+    },
+    {
+      "unit": "chr_golem_out",
+      "status": "verified",
+      "batch": 4,
+      "flags": [],
+      "rawFrames": 361,
+      "notes": ""
+    },
+    {
+      "unit": "chr_golemite_out",
+      "status": "needs_manual_plan",
+      "batch": 4,
+      "flags": [
+        "auto_plan"
+      ],
+      "rawFrames": 361,
+      "notes": ""
+    },
+    {
+      "unit": "chr_hog_rider_out",
+      "status": "needs_manual_plan",
+      "batch": 4,
+      "flags": [
+        "auto_plan"
+      ],
+      "rawFrames": 342,
+      "notes": ""
+    },
+    {
+      "unit": "chr_ice_spirits_out",
+      "status": "needs_manual_plan",
+      "batch": 4,
+      "flags": [
+        "auto_plan"
+      ],
+      "rawFrames": 82,
+      "notes": ""
+    },
+    {
+      "unit": "chr_ice_wizard_out",
+      "status": "verified",
+      "batch": 4,
+      "flags": [],
+      "rawFrames": 335,
+      "notes": ""
+    },
+    {
+      "unit": "chr_knight_out",
+      "status": "verified",
+      "batch": 4,
+      "flags": [],
+      "rawFrames": 486,
+      "notes": ""
+    },
+    {
+      "unit": "chr_lava_hound_out",
+      "status": "needs_manual_plan",
+      "batch": 4,
+      "flags": [
+        "auto_plan"
+      ],
+      "rawFrames": 306,
+      "notes": ""
+    },
+    {
+      "unit": "chr_lava_pups_out",
+      "status": "needs_manual_plan",
+      "batch": 4,
+      "flags": [
+        "auto_plan"
+      ],
+      "rawFrames": 163,
+      "notes": ""
+    },
+    {
+      "unit": "chr_mega_knight_out",
+      "status": "needs_manual_plan",
+      "batch": 5,
+      "flags": [
+        "auto_plan"
+      ],
+      "rawFrames": 619,
+      "notes": ""
+    },
+    {
+      "unit": "chr_mega_minion_out",
+      "status": "verified",
+      "batch": 5,
+      "flags": [],
+      "rawFrames": 252,
+      "notes": ""
+    },
+    {
+      "unit": "chr_miner_out",
+      "status": "needs_manual_plan",
+      "batch": 5,
+      "flags": [
+        "auto_plan"
+      ],
+      "rawFrames": 415,
+      "notes": ""
+    },
+    {
+      "unit": "chr_mini_pekka_out",
+      "status": "needs_manual_plan",
+      "batch": 5,
+      "flags": [
+        "auto_plan"
+      ],
+      "rawFrames": 416,
+      "notes": ""
+    },
+    {
+      "unit": "chr_minion_out",
+      "status": "needs_manual_plan",
+      "batch": 5,
+      "flags": [
+        "auto_plan"
+      ],
+      "rawFrames": 270,
+      "notes": ""
+    },
+    {
+      "unit": "chr_movingcannon_out",
+      "status": "verified",
+      "batch": 5,
+      "flags": [],
+      "rawFrames": 145,
+      "notes": ""
+    },
+    {
+      "unit": "chr_musketeer_out",
+      "status": "needs_manual_plan",
+      "batch": 5,
+      "flags": [
+        "auto_plan"
+      ],
+      "rawFrames": 414,
+      "notes": ""
+    },
+    {
+      "unit": "chr_pekka_out",
+      "status": "needs_manual_plan",
+      "batch": 5,
+      "flags": [
+        "auto_plan"
+      ],
+      "rawFrames": 396,
+      "notes": ""
+    },
+    {
+      "unit": "chr_prince_out",
+      "status": "needs_manual_plan",
+      "batch": 5,
+      "flags": [
+        "auto_plan"
+      ],
+      "rawFrames": 522,
+      "notes": ""
+    },
+    {
+      "unit": "chr_princess_out",
+      "status": "needs_manual_plan",
+      "batch": 5,
+      "flags": [
+        "auto_plan"
+      ],
+      "rawFrames": 748,
+      "notes": ""
+    },
+    {
+      "unit": "chr_rage_barbarian_out",
+      "status": "needs_manual_plan",
+      "batch": 6,
+      "flags": [
+        "auto_plan"
+      ],
+      "rawFrames": 346,
+      "notes": ""
+    },
+    {
+      "unit": "chr_royal_giant_out",
+      "status": "needs_manual_plan",
+      "batch": 6,
+      "flags": [
+        "auto_plan"
+      ],
+      "rawFrames": 477,
+      "notes": ""
+    },
+    {
+      "unit": "chr_skeleton_balloon_out",
+      "status": "needs_manual_plan",
+      "batch": 6,
+      "flags": [
+        "auto_plan"
+      ],
+      "rawFrames": 6,
+      "notes": ""
+    },
+    {
+      "unit": "chr_skeleton_out",
+      "status": "needs_manual_plan",
+      "batch": 6,
+      "flags": [
+        "auto_plan"
+      ],
+      "rawFrames": 117,
+      "notes": ""
+    },
+    {
+      "unit": "chr_skeleton_warrior_out",
+      "status": "needs_manual_plan",
+      "batch": 6,
+      "flags": [
+        "auto_plan"
+      ],
+      "rawFrames": 720,
+      "notes": ""
+    },
+    {
+      "unit": "chr_snowman_out",
+      "status": "needs_direction_layout_check",
+      "batch": 6,
+      "flags": [
+        "move_interleaved_likely",
+        "attack_interleaved_likely",
+        "auto_plan"
+      ],
+      "rawFrames": 342,
+      "notes": ""
+    },
+    {
+      "unit": "chr_valkyrie_out",
+      "status": "needs_manual_plan",
+      "batch": 6,
+      "flags": [
+        "auto_plan"
+      ],
+      "rawFrames": 379,
+      "notes": ""
+    },
+    {
+      "unit": "chr_witch_out",
+      "status": "verified",
+      "batch": 6,
+      "flags": [],
+      "rawFrames": 253,
+      "notes": ""
+    },
+    {
+      "unit": "chr_wizard_out",
+      "status": "needs_manual_plan",
+      "batch": 6,
+      "flags": [
+        "auto_plan"
+      ],
+      "rawFrames": 312,
+      "notes": ""
+    },
+    {
+      "unit": "chr_zap_machine_out",
+      "status": "needs_manual_plan",
+      "batch": 6,
+      "flags": [
+        "auto_plan"
+      ],
+      "rawFrames": 265,
+      "notes": ""
+    }
+  ]
+}

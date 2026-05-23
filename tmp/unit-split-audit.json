@@ -1,0 +1,1355 @@
+{
+  "generatedAt": "2026-05-17T06:05:06.328281Z",
+  "units": [
+    {
+      "unit": "building_bomb_tower_out",
+      "rawFrames": 3,
+      "planSource": "auto",
+      "move": null,
+      "attack": null,
+      "flags": [
+        "auto_plan"
+      ]
+    },
+    {
+      "unit": "building_elixir_collector_out",
+      "rawFrames": 5,
+      "planSource": "auto",
+      "move": null,
+      "attack": null,
+      "flags": [
+        "auto_plan"
+      ]
+    },
+    {
+      "unit": "building_firespirit_hut_out",
+      "rawFrames": 13,
+      "planSource": "auto",
+      "move": {
+        "groupedScore": 1000000000.0,
+        "interleavedScore": 1000000000.0,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 9,
+        "lowCoverage": false
+      },
+      "attack": {
+        "groupedScore": 1000000000.0,
+        "interleavedScore": 1000000000.0,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 9,
+        "lowCoverage": false
+      },
+      "flags": [
+        "auto_plan"
+      ]
+    },
+    {
+      "unit": "building_goblin_hut_out",
+      "rawFrames": 5,
+      "planSource": "auto",
+      "move": null,
+      "attack": null,
+      "flags": [
+        "auto_plan"
+      ]
+    },
+    {
+      "unit": "building_inferno_tower_out",
+      "rawFrames": 3,
+      "planSource": "auto",
+      "move": null,
+      "attack": null,
+      "flags": [
+        "auto_plan"
+      ]
+    },
+    {
+      "unit": "building_mega_bomb_out",
+      "rawFrames": 14,
+      "planSource": "auto",
+      "move": {
+        "groupedScore": 1000000000.0,
+        "interleavedScore": 1000000000.0,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 9,
+        "lowCoverage": false
+      },
+      "attack": {
+        "groupedScore": 1000000000.0,
+        "interleavedScore": 1000000000.0,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 9,
+        "lowCoverage": false
+      },
+      "flags": [
+        "auto_plan"
+      ]
+    },
+    {
+      "unit": "building_mortar_out",
+      "rawFrames": 10,
+      "planSource": "auto",
+      "move": {
+        "groupedScore": 1000000000.0,
+        "interleavedScore": 1000000000.0,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 9,
+        "lowCoverage": false
+      },
+      "attack": {
+        "groupedScore": 1000000000.0,
+        "interleavedScore": 1000000000.0,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 9,
+        "lowCoverage": false
+      },
+      "flags": [
+        "auto_plan"
+      ]
+    },
+    {
+      "unit": "building_rage_bottle_out",
+      "rawFrames": 1,
+      "planSource": "auto",
+      "move": null,
+      "attack": null,
+      "flags": [
+        "auto_plan"
+      ]
+    },
+    {
+      "unit": "building_tesla_out",
+      "rawFrames": 41,
+      "planSource": "auto",
+      "move": {
+        "groupedScore": 28.733923150433434,
+        "interleavedScore": 27.143118540445965,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 36,
+        "lowCoverage": false
+      },
+      "attack": {
+        "groupedScore": 28.733923150433434,
+        "interleavedScore": 27.143118540445965,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 36,
+        "lowCoverage": false
+      },
+      "flags": [
+        "auto_plan"
+      ]
+    },
+    {
+      "unit": "building_tombstone_out",
+      "rawFrames": 18,
+      "planSource": "auto",
+      "move": {
+        "groupedScore": 34.0974964565701,
+        "interleavedScore": 31.865185260772705,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 18,
+        "lowCoverage": false
+      },
+      "attack": {
+        "groupedScore": 34.0974964565701,
+        "interleavedScore": 31.865185260772705,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 18,
+        "lowCoverage": false
+      },
+      "flags": [
+        "auto_plan"
+      ]
+    },
+    {
+      "unit": "building_xbow_out",
+      "rawFrames": 21,
+      "planSource": "auto",
+      "move": {
+        "groupedScore": 18.196955892774795,
+        "interleavedScore": 27.63810157775879,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 18,
+        "lowCoverage": false
+      },
+      "attack": {
+        "groupedScore": 18.196955892774795,
+        "interleavedScore": 27.63810157775879,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 18,
+        "lowCoverage": false
+      },
+      "flags": [
+        "auto_plan"
+      ]
+    },
+    {
+      "unit": "chr_archer_out",
+      "rawFrames": 252,
+      "planSource": "manual",
+      "move": {
+        "groupedScore": 12.778002421061197,
+        "interleavedScore": 17.225452362544953,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 72,
+        "lowCoverage": false
+      },
+      "attack": {
+        "groupedScore": 12.54332263381393,
+        "interleavedScore": 22.48670835848208,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 36,
+        "lowCoverage": false
+      },
+      "flags": []
+    },
+    {
+      "unit": "chr_axe_man_out",
+      "rawFrames": 360,
+      "planSource": "auto",
+      "move": {
+        "groupedScore": 8.130917929467701,
+        "interleavedScore": 2.665731603457105,
+        "likelyInterleaved": true,
+        "dirs": 12,
+        "frames": 180,
+        "lowCoverage": false
+      },
+      "attack": {
+        "groupedScore": 8.130917929467701,
+        "interleavedScore": 2.665731603457105,
+        "likelyInterleaved": true,
+        "dirs": 12,
+        "frames": 180,
+        "lowCoverage": false
+      },
+      "flags": [
+        "move_interleaved_likely",
+        "attack_interleaved_likely",
+        "auto_plan"
+      ]
+    },
+    {
+      "unit": "chr_baby_dragon_out",
+      "rawFrames": 651,
+      "planSource": "auto",
+      "move": {
+        "groupedScore": 15.44698083792494,
+        "interleavedScore": 16.337594365103516,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 648,
+        "lowCoverage": false
+      },
+      "attack": {
+        "groupedScore": 15.44698083792494,
+        "interleavedScore": 16.337594365103516,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 648,
+        "lowCoverage": false
+      },
+      "flags": [
+        "auto_plan"
+      ]
+    },
+    {
+      "unit": "chr_balloon_out",
+      "rawFrames": 10,
+      "planSource": "auto",
+      "move": {
+        "groupedScore": 1000000000.0,
+        "interleavedScore": 1000000000.0,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 9,
+        "lowCoverage": true
+      },
+      "attack": {
+        "groupedScore": 1000000000.0,
+        "interleavedScore": 1000000000.0,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 9,
+        "lowCoverage": true
+      },
+      "flags": [
+        "move_low_coverage_parts",
+        "attack_low_coverage_parts",
+        "auto_plan"
+      ]
+    },
+    {
+      "unit": "chr_bandit_out",
+      "rawFrames": 325,
+      "planSource": "auto",
+      "move": {
+        "groupedScore": 14.207766034244711,
+        "interleavedScore": 14.246753349802852,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 162,
+        "lowCoverage": false
+      },
+      "attack": {
+        "groupedScore": 14.207766034244711,
+        "interleavedScore": 14.246753349802852,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 162,
+        "lowCoverage": false
+      },
+      "flags": [
+        "auto_plan"
+      ]
+    },
+    {
+      "unit": "chr_barbarian_out",
+      "rawFrames": 1029,
+      "planSource": "auto",
+      "move": {
+        "groupedScore": 7.5915048136472,
+        "interleavedScore": 10.065089265886426,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 1026,
+        "lowCoverage": false
+      },
+      "attack": {
+        "groupedScore": 7.5915048136472,
+        "interleavedScore": 10.065089265886426,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 1026,
+        "lowCoverage": false
+      },
+      "flags": [
+        "auto_plan"
+      ]
+    },
+    {
+      "unit": "chr_bats_out",
+      "rawFrames": 90,
+      "planSource": "auto",
+      "move": {
+        "groupedScore": 8.528792734499332,
+        "interleavedScore": 11.993876739784524,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 90,
+        "lowCoverage": false
+      },
+      "attack": {
+        "groupedScore": 8.528792734499332,
+        "interleavedScore": 11.993876739784524,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 90,
+        "lowCoverage": false
+      },
+      "flags": [
+        "auto_plan"
+      ]
+    },
+    {
+      "unit": "chr_battle_ram_out",
+      "rawFrames": 243,
+      "planSource": "auto",
+      "move": {
+        "groupedScore": 11.721681526360603,
+        "interleavedScore": 11.654930801950714,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 243,
+        "lowCoverage": false
+      },
+      "attack": {
+        "groupedScore": 11.721681526360603,
+        "interleavedScore": 11.654930801950714,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 243,
+        "lowCoverage": false
+      },
+      "flags": [
+        "auto_plan"
+      ]
+    },
+    {
+      "unit": "chr_black_knight_out",
+      "rawFrames": 1016,
+      "planSource": "auto",
+      "move": {
+        "groupedScore": 5.920064376814971,
+        "interleavedScore": 10.666381691656415,
+        "likelyInterleaved": false,
+        "dirs": 8,
+        "frames": 1016,
+        "lowCoverage": false
+      },
+      "attack": {
+        "groupedScore": 5.920064376814971,
+        "interleavedScore": 10.666381691656415,
+        "likelyInterleaved": false,
+        "dirs": 8,
+        "frames": 1016,
+        "lowCoverage": false
+      },
+      "flags": [
+        "auto_plan"
+      ]
+    },
+    {
+      "unit": "chr_bomber_out",
+      "rawFrames": 432,
+      "planSource": "auto",
+      "move": {
+        "groupedScore": 8.461369125615983,
+        "interleavedScore": 12.22624273640769,
+        "likelyInterleaved": false,
+        "dirs": 12,
+        "frames": 432,
+        "lowCoverage": false
+      },
+      "attack": {
+        "groupedScore": 8.461369125615983,
+        "interleavedScore": 12.22624273640769,
+        "likelyInterleaved": false,
+        "dirs": 12,
+        "frames": 432,
+        "lowCoverage": false
+      },
+      "flags": [
+        "auto_plan"
+      ]
+    },
+    {
+      "unit": "chr_bowler_out",
+      "rawFrames": 486,
+      "planSource": "auto",
+      "move": {
+        "groupedScore": 10.183442729074251,
+        "interleavedScore": 19.918461792623972,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 486,
+        "lowCoverage": false
+      },
+      "attack": {
+        "groupedScore": 10.183442729074251,
+        "interleavedScore": 19.918461792623972,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 486,
+        "lowCoverage": false
+      },
+      "flags": [
+        "auto_plan"
+      ]
+    },
+    {
+      "unit": "chr_dark_witch_out",
+      "rawFrames": 344,
+      "planSource": "auto",
+      "move": {
+        "groupedScore": 7.353352013177106,
+        "interleavedScore": 5.678201103316886,
+        "likelyInterleaved": true,
+        "dirs": 8,
+        "frames": 344,
+        "lowCoverage": false
+      },
+      "attack": {
+        "groupedScore": 7.353352013177106,
+        "interleavedScore": 5.678201103316886,
+        "likelyInterleaved": true,
+        "dirs": 8,
+        "frames": 344,
+        "lowCoverage": false
+      },
+      "flags": [
+        "move_interleaved_likely",
+        "attack_interleaved_likely",
+        "auto_plan"
+      ]
+    },
+    {
+      "unit": "chr_electro_wizard_out",
+      "rawFrames": 301,
+      "planSource": "auto",
+      "move": {
+        "groupedScore": 13.171827612865147,
+        "interleavedScore": 14.761467544568909,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 297,
+        "lowCoverage": false
+      },
+      "attack": {
+        "groupedScore": 13.171827612865147,
+        "interleavedScore": 14.761467544568909,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 297,
+        "lowCoverage": false
+      },
+      "flags": [
+        "auto_plan"
+      ]
+    },
+    {
+      "unit": "chr_fire_firespirit_out",
+      "rawFrames": 82,
+      "planSource": "auto",
+      "move": {
+        "groupedScore": 5.633922861682044,
+        "interleavedScore": 5.918979353374905,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 81,
+        "lowCoverage": false
+      },
+      "attack": {
+        "groupedScore": 5.633922861682044,
+        "interleavedScore": 5.918979353374905,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 81,
+        "lowCoverage": false
+      },
+      "flags": [
+        "auto_plan"
+      ]
+    },
+    {
+      "unit": "chr_flying_machine_out",
+      "rawFrames": 90,
+      "planSource": "auto",
+      "move": {
+        "groupedScore": 23.706097614617995,
+        "interleavedScore": 21.089925486364482,
+        "likelyInterleaved": true,
+        "dirs": 9,
+        "frames": 90,
+        "lowCoverage": false
+      },
+      "attack": {
+        "groupedScore": 23.706097614617995,
+        "interleavedScore": 21.089925486364482,
+        "likelyInterleaved": true,
+        "dirs": 9,
+        "frames": 90,
+        "lowCoverage": false
+      },
+      "flags": [
+        "move_interleaved_likely",
+        "attack_interleaved_likely",
+        "auto_plan"
+      ]
+    },
+    {
+      "unit": "chr_giant_out",
+      "rawFrames": 468,
+      "planSource": "auto",
+      "move": {
+        "groupedScore": 19.5835644642512,
+        "interleavedScore": 22.76396023856269,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 234,
+        "lowCoverage": false
+      },
+      "attack": {
+        "groupedScore": 19.5835644642512,
+        "interleavedScore": 22.76396023856269,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 234,
+        "lowCoverage": false
+      },
+      "flags": [
+        "auto_plan"
+      ]
+    },
+    {
+      "unit": "chr_giant_skeleton_out",
+      "rawFrames": 450,
+      "planSource": "auto",
+      "move": {
+        "groupedScore": 11.280289662397909,
+        "interleavedScore": 22.254734696714785,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 450,
+        "lowCoverage": false
+      },
+      "attack": {
+        "groupedScore": 11.280289662397909,
+        "interleavedScore": 22.254734696714785,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 450,
+        "lowCoverage": false
+      },
+      "flags": [
+        "auto_plan"
+      ]
+    },
+    {
+      "unit": "chr_goblin_archer_out",
+      "rawFrames": 342,
+      "planSource": "auto",
+      "move": {
+        "groupedScore": 6.563332125231311,
+        "interleavedScore": 7.793068459800056,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 342,
+        "lowCoverage": false
+      },
+      "attack": {
+        "groupedScore": 6.563332125231311,
+        "interleavedScore": 7.793068459800056,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 342,
+        "lowCoverage": false
+      },
+      "flags": [
+        "auto_plan"
+      ]
+    },
+    {
+      "unit": "chr_goblin_blowdart_out",
+      "rawFrames": 252,
+      "planSource": "auto",
+      "move": {
+        "groupedScore": 9.314057520031929,
+        "interleavedScore": 11.84109218319257,
+        "likelyInterleaved": false,
+        "dirs": 12,
+        "frames": 252,
+        "lowCoverage": false
+      },
+      "attack": {
+        "groupedScore": 9.314057520031929,
+        "interleavedScore": 11.84109218319257,
+        "likelyInterleaved": false,
+        "dirs": 12,
+        "frames": 252,
+        "lowCoverage": false
+      },
+      "flags": [
+        "auto_plan"
+      ]
+    },
+    {
+      "unit": "chr_goblin_out",
+      "rawFrames": 288,
+      "planSource": "manual",
+      "move": {
+        "groupedScore": 7.012235724736774,
+        "interleavedScore": 9.669548852103096,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 72,
+        "lowCoverage": false
+      },
+      "attack": {
+        "groupedScore": 8.415171873001825,
+        "interleavedScore": 10.847444390493726,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 72,
+        "lowCoverage": false
+      },
+      "flags": []
+    },
+    {
+      "unit": "chr_goblin_referee_out",
+      "rawFrames": 21,
+      "planSource": "auto",
+      "move": {
+        "groupedScore": 18.74224548869663,
+        "interleavedScore": 33.787121031019424,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 18,
+        "lowCoverage": false
+      },
+      "attack": {
+        "groupedScore": 18.74224548869663,
+        "interleavedScore": 33.787121031019424,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 18,
+        "lowCoverage": false
+      },
+      "flags": [
+        "auto_plan"
+      ]
+    },
+    {
+      "unit": "chr_golem_out",
+      "rawFrames": 361,
+      "planSource": "manual",
+      "move": {
+        "groupedScore": 5.559366358651055,
+        "interleavedScore": 11.236223235274807,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 108,
+        "lowCoverage": false
+      },
+      "attack": {
+        "groupedScore": 8.620010729189273,
+        "interleavedScore": 12.631026126720288,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 43,
+        "lowCoverage": false
+      },
+      "flags": []
+    },
+    {
+      "unit": "chr_golemite_out",
+      "rawFrames": 361,
+      "planSource": "auto",
+      "move": {
+        "groupedScore": 4.776706592649476,
+        "interleavedScore": 6.383891957947331,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 360,
+        "lowCoverage": false
+      },
+      "attack": {
+        "groupedScore": 4.776706592649476,
+        "interleavedScore": 6.383891957947331,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 360,
+        "lowCoverage": false
+      },
+      "flags": [
+        "auto_plan"
+      ]
+    },
+    {
+      "unit": "chr_hog_rider_out",
+      "rawFrames": 342,
+      "planSource": "auto",
+      "move": {
+        "groupedScore": 7.0346661086555,
+        "interleavedScore": 10.966415511953223,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 342,
+        "lowCoverage": false
+      },
+      "attack": {
+        "groupedScore": 7.0346661086555,
+        "interleavedScore": 10.966415511953223,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 342,
+        "lowCoverage": false
+      },
+      "flags": [
+        "auto_plan"
+      ]
+    },
+    {
+      "unit": "chr_ice_spirits_out",
+      "rawFrames": 82,
+      "planSource": "auto",
+      "move": {
+        "groupedScore": 15.366763326856825,
+        "interleavedScore": 16.970090279976528,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 81,
+        "lowCoverage": false
+      },
+      "attack": {
+        "groupedScore": 15.366763326856825,
+        "interleavedScore": 16.970090279976528,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 81,
+        "lowCoverage": false
+      },
+      "flags": [
+        "auto_plan"
+      ]
+    },
+    {
+      "unit": "chr_ice_wizard_out",
+      "rawFrames": 335,
+      "planSource": "manual",
+      "move": {
+        "groupedScore": 6.329228405271554,
+        "interleavedScore": 8.806941232984029,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 72,
+        "lowCoverage": false
+      },
+      "attack": {
+        "groupedScore": 7.771170293843305,
+        "interleavedScore": 7.76238716090167,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 71,
+        "lowCoverage": false
+      },
+      "flags": []
+    },
+    {
+      "unit": "chr_knight_out",
+      "rawFrames": 486,
+      "planSource": "manual",
+      "move": {
+        "groupedScore": 4.015603440779227,
+        "interleavedScore": 7.575668897893694,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 117,
+        "lowCoverage": false
+      },
+      "attack": {
+        "groupedScore": 7.5617822052067165,
+        "interleavedScore": 11.44483757426596,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 126,
+        "lowCoverage": false
+      },
+      "flags": []
+    },
+    {
+      "unit": "chr_lava_hound_out",
+      "rawFrames": 306,
+      "planSource": "auto",
+      "move": {
+        "groupedScore": 8.457207306466922,
+        "interleavedScore": 11.347276882691817,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 306,
+        "lowCoverage": false
+      },
+      "attack": {
+        "groupedScore": 8.457207306466922,
+        "interleavedScore": 11.347276882691817,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 306,
+        "lowCoverage": false
+      },
+      "flags": [
+        "auto_plan"
+      ]
+    },
+    {
+      "unit": "chr_lava_pups_out",
+      "rawFrames": 163,
+      "planSource": "auto",
+      "move": {
+        "groupedScore": 11.052551523532744,
+        "interleavedScore": 16.141595080007914,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 162,
+        "lowCoverage": false
+      },
+      "attack": {
+        "groupedScore": 11.052551523532744,
+        "interleavedScore": 16.141595080007914,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 162,
+        "lowCoverage": false
+      },
+      "flags": [
+        "auto_plan"
+      ]
+    },
+    {
+      "unit": "chr_mega_knight_out",
+      "rawFrames": 619,
+      "planSource": "auto",
+      "move": {
+        "groupedScore": 9.240851305017424,
+        "interleavedScore": 11.933027080431655,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 612,
+        "lowCoverage": false
+      },
+      "attack": {
+        "groupedScore": 9.240851305017424,
+        "interleavedScore": 11.933027080431655,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 612,
+        "lowCoverage": false
+      },
+      "flags": [
+        "auto_plan"
+      ]
+    },
+    {
+      "unit": "chr_mega_minion_out",
+      "rawFrames": 252,
+      "planSource": "manual",
+      "move": {
+        "groupedScore": 1.5275000078337533,
+        "interleavedScore": 6.5084587884327725,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 72,
+        "lowCoverage": false
+      },
+      "attack": {
+        "groupedScore": 10.92964905279654,
+        "interleavedScore": 14.630406821215594,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 36,
+        "lowCoverage": false
+      },
+      "flags": []
+    },
+    {
+      "unit": "chr_miner_out",
+      "rawFrames": 415,
+      "planSource": "auto",
+      "move": {
+        "groupedScore": 7.33788037241241,
+        "interleavedScore": 10.267723480271705,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 414,
+        "lowCoverage": false
+      },
+      "attack": {
+        "groupedScore": 7.33788037241241,
+        "interleavedScore": 10.267723480271705,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 414,
+        "lowCoverage": false
+      },
+      "flags": [
+        "auto_plan"
+      ]
+    },
+    {
+      "unit": "chr_mini_pekka_out",
+      "rawFrames": 416,
+      "planSource": "auto",
+      "move": {
+        "groupedScore": 6.462091324668305,
+        "interleavedScore": 10.40506477975378,
+        "likelyInterleaved": false,
+        "dirs": 8,
+        "frames": 416,
+        "lowCoverage": false
+      },
+      "attack": {
+        "groupedScore": 6.462091324668305,
+        "interleavedScore": 10.40506477975378,
+        "likelyInterleaved": false,
+        "dirs": 8,
+        "frames": 416,
+        "lowCoverage": false
+      },
+      "flags": [
+        "auto_plan"
+      ]
+    },
+    {
+      "unit": "chr_minion_out",
+      "rawFrames": 270,
+      "planSource": "auto",
+      "move": {
+        "groupedScore": 11.27446985336099,
+        "interleavedScore": 17.178025395477412,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 270,
+        "lowCoverage": false
+      },
+      "attack": {
+        "groupedScore": 11.27446985336099,
+        "interleavedScore": 17.178025395477412,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 270,
+        "lowCoverage": false
+      },
+      "flags": [
+        "auto_plan"
+      ]
+    },
+    {
+      "unit": "chr_movingcannon_out",
+      "rawFrames": 145,
+      "planSource": "manual",
+      "move": {
+        "groupedScore": 14.380931102236111,
+        "interleavedScore": 17.612441110610963,
+        "likelyInterleaved": false,
+        "dirs": 12,
+        "frames": 72,
+        "lowCoverage": false
+      },
+      "attack": {
+        "groupedScore": 14.380931102236111,
+        "interleavedScore": 17.612441110610963,
+        "likelyInterleaved": false,
+        "dirs": 12,
+        "frames": 72,
+        "lowCoverage": false
+      },
+      "flags": []
+    },
+    {
+      "unit": "chr_musketeer_out",
+      "rawFrames": 414,
+      "planSource": "auto",
+      "move": {
+        "groupedScore": 10.897144272886676,
+        "interleavedScore": 17.075864867222162,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 414,
+        "lowCoverage": false
+      },
+      "attack": {
+        "groupedScore": 10.897144272886676,
+        "interleavedScore": 17.075864867222162,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 414,
+        "lowCoverage": false
+      },
+      "flags": [
+        "auto_plan"
+      ]
+    },
+    {
+      "unit": "chr_pekka_out",
+      "rawFrames": 396,
+      "planSource": "auto",
+      "move": {
+        "groupedScore": 4.80693328504761,
+        "interleavedScore": 8.335068695868054,
+        "likelyInterleaved": false,
+        "dirs": 12,
+        "frames": 396,
+        "lowCoverage": false
+      },
+      "attack": {
+        "groupedScore": 4.80693328504761,
+        "interleavedScore": 8.335068695868054,
+        "likelyInterleaved": false,
+        "dirs": 12,
+        "frames": 396,
+        "lowCoverage": false
+      },
+      "flags": [
+        "auto_plan"
+      ]
+    },
+    {
+      "unit": "chr_prince_out",
+      "rawFrames": 522,
+      "planSource": "auto",
+      "move": {
+        "groupedScore": 6.0937371216787,
+        "interleavedScore": 10.735563060693574,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 522,
+        "lowCoverage": false
+      },
+      "attack": {
+        "groupedScore": 6.0937371216787,
+        "interleavedScore": 10.735563060693574,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 522,
+        "lowCoverage": false
+      },
+      "flags": [
+        "auto_plan"
+      ]
+    },
+    {
+      "unit": "chr_princess_out",
+      "rawFrames": 748,
+      "planSource": "auto",
+      "move": {
+        "groupedScore": 6.003762991770819,
+        "interleavedScore": 7.541411933860158,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 747,
+        "lowCoverage": false
+      },
+      "attack": {
+        "groupedScore": 6.003762991770819,
+        "interleavedScore": 7.541411933860158,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 747,
+        "lowCoverage": false
+      },
+      "flags": [
+        "auto_plan"
+      ]
+    },
+    {
+      "unit": "chr_rage_barbarian_out",
+      "rawFrames": 346,
+      "planSource": "auto",
+      "move": {
+        "groupedScore": 10.783926790540999,
+        "interleavedScore": 17.571010223022093,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 342,
+        "lowCoverage": false
+      },
+      "attack": {
+        "groupedScore": 10.783926790540999,
+        "interleavedScore": 17.571010223022093,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 342,
+        "lowCoverage": false
+      },
+      "flags": [
+        "auto_plan"
+      ]
+    },
+    {
+      "unit": "chr_royal_giant_out",
+      "rawFrames": 477,
+      "planSource": "auto",
+      "move": {
+        "groupedScore": 10.693825705183876,
+        "interleavedScore": 22.782737493769737,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 477,
+        "lowCoverage": false
+      },
+      "attack": {
+        "groupedScore": 10.693825705183876,
+        "interleavedScore": 22.782737493769737,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 477,
+        "lowCoverage": false
+      },
+      "flags": [
+        "auto_plan"
+      ]
+    },
+    {
+      "unit": "chr_skeleton_balloon_out",
+      "rawFrames": 6,
+      "planSource": "auto",
+      "move": null,
+      "attack": null,
+      "flags": [
+        "auto_plan"
+      ]
+    },
+    {
+      "unit": "chr_skeleton_out",
+      "rawFrames": 117,
+      "planSource": "auto",
+      "move": {
+        "groupedScore": 4.938469380140305,
+        "interleavedScore": 6.897084152257001,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 117,
+        "lowCoverage": false
+      },
+      "attack": {
+        "groupedScore": 4.938469380140305,
+        "interleavedScore": 6.897084152257001,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 117,
+        "lowCoverage": false
+      },
+      "flags": [
+        "auto_plan"
+      ]
+    },
+    {
+      "unit": "chr_skeleton_warrior_out",
+      "rawFrames": 720,
+      "planSource": "auto",
+      "move": {
+        "groupedScore": 5.286275117747528,
+        "interleavedScore": 8.219511059044445,
+        "likelyInterleaved": false,
+        "dirs": 12,
+        "frames": 720,
+        "lowCoverage": false
+      },
+      "attack": {
+        "groupedScore": 5.286275117747528,
+        "interleavedScore": 8.219511059044445,
+        "likelyInterleaved": false,
+        "dirs": 12,
+        "frames": 720,
+        "lowCoverage": false
+      },
+      "flags": [
+        "auto_plan"
+      ]
+    },
+    {
+      "unit": "chr_snowman_out",
+      "rawFrames": 342,
+      "planSource": "auto",
+      "move": {
+        "groupedScore": 20.046796281953473,
+        "interleavedScore": 14.98369179115639,
+        "likelyInterleaved": true,
+        "dirs": 9,
+        "frames": 342,
+        "lowCoverage": false
+      },
+      "attack": {
+        "groupedScore": 20.046796281953473,
+        "interleavedScore": 14.98369179115639,
+        "likelyInterleaved": true,
+        "dirs": 9,
+        "frames": 342,
+        "lowCoverage": false
+      },
+      "flags": [
+        "move_interleaved_likely",
+        "attack_interleaved_likely",
+        "auto_plan"
+      ]
+    },
+    {
+      "unit": "chr_valkyrie_out",
+      "rawFrames": 379,
+      "planSource": "auto",
+      "move": {
+        "groupedScore": 7.238257496822171,
+        "interleavedScore": 8.707468344913266,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 378,
+        "lowCoverage": false
+      },
+      "attack": {
+        "groupedScore": 7.238257496822171,
+        "interleavedScore": 8.707468344913266,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 378,
+        "lowCoverage": false
+      },
+      "flags": [
+        "auto_plan"
+      ]
+    },
+    {
+      "unit": "chr_witch_out",
+      "rawFrames": 253,
+      "planSource": "manual",
+      "move": {
+        "groupedScore": 9.240945935249329,
+        "interleavedScore": 18.190559254752266,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 84,
+        "lowCoverage": false
+      },
+      "attack": {
+        "groupedScore": 9.509563975863987,
+        "interleavedScore": 18.5351373884413,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 37,
+        "lowCoverage": false
+      },
+      "flags": []
+    },
+    {
+      "unit": "chr_wizard_out",
+      "rawFrames": 312,
+      "planSource": "auto",
+      "move": {
+        "groupedScore": 11.101415717800458,
+        "interleavedScore": 15.265647667249043,
+        "likelyInterleaved": false,
+        "dirs": 12,
+        "frames": 312,
+        "lowCoverage": false
+      },
+      "attack": {
+        "groupedScore": 11.101415717800458,
+        "interleavedScore": 15.265647667249043,
+        "likelyInterleaved": false,
+        "dirs": 12,
+        "frames": 312,
+        "lowCoverage": false
+      },
+      "flags": [
+        "auto_plan"
+      ]
+    },
+    {
+      "unit": "chr_zap_machine_out",
+      "rawFrames": 265,
+      "planSource": "auto",
+      "move": {
+        "groupedScore": 8.517119201254987,
+        "interleavedScore": 11.620791685959649,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 261,
+        "lowCoverage": false
+      },
+      "attack": {
+        "groupedScore": 8.517119201254987,
+        "interleavedScore": 11.620791685959649,
+        "likelyInterleaved": false,
+        "dirs": 9,
+        "frames": 261,
+        "lowCoverage": false
+      },
+      "flags": [
+        "auto_plan"
+      ]
+    }
+  ]
+}
